@@ -2,6 +2,8 @@
 
 A private trip planner for five friends: Peenya → Mysuru → Ooty → Coonoor → home, 25–27 December 2026.
 
+**Live:** https://ooty-trip-delta.vercel.app (sign-in required; friends use the invite link the planner sends them)
+
 One person (the planner) signs in and sees everything. The other four get one invite link where they add their first name, photo and WhatsApp number. They cannot open the planner.
 
 <img src="docs/home.jpg" alt="Home page on a phone" width="300"> <img src="docs/join.jpg" alt="Friend invite form on a phone" width="300">
