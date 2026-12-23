@@ -57,7 +57,7 @@ function friend(db,body){
   return null;
 }
 
-const CSP="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
+const CSP="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob:; connect-src 'self' https://api.open-meteo.com; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
 const reply=(status,body,extra={})=>({status,body,headers:{'content-type':typeof body==='string'&&body.startsWith('<')?'text/html; charset=utf-8':'application/json; charset=utf-8','cache-control':'no-store','content-security-policy':CSP,'x-content-type-options':'nosniff','referrer-policy':'no-referrer','x-robots-tag':'noindex, nofollow',...extra}});
 const json=(status,obj,extra)=>reply(status,JSON.stringify(obj),extra);
 

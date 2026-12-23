@@ -15,7 +15,7 @@ Everything on the Home page, from top to bottom.
 ### 1. Trip header
 - **Dates and title:** "December 25–27 · Dates confirmed", *Three days in the blue hills*.
 - **Counters:** travellers (5) and how much of the packing list is done.
-- **Weather pill:** Ooty temperature range and rain chance, with the time the forecast was saved. Tap it to jump to the forecast.
+- **Weather pill:** Ooty temperature range and rain chance, marked live or saved with its time. Tap it to jump to the forecast.
 - **Quick links:** the day's driving route in Google Maps, add the trip to Google Calendar, share the plan on WhatsApp, and the official Nilgiris e-pass portal.
 - **Animated scene:** hills, forest, a car and a walker, with a Pause button. It stays still if the device asks for reduced motion.
 - **Route line:** Peenya → Mysuru → Ooty → Coonoor → home.
@@ -36,7 +36,7 @@ The next item in the plan, how long until it starts, the one after it, and **Ope
 - Day range for Ooty, Coonoor and Mettupalayam.
 - What to wear, plus links to IMD and Google weather.
 
-The forecast is a saved copy from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). Refresh it with `python3 tools/get-weather.py` and deploy again.
+The forecast loads live from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0) each time the app is opened; your browser asks Open-Meteo directly for the route towns. If that fails, a saved copy is shown with its time. Refresh the saved copy with `node tools/get-weather.cjs` and deploy again.
 
 ### 6. Ready to roll?
 A before-Friday checklist: everyone joined, drivers set, packing, real names, rental car and budget. Tap a line to fix it.
