@@ -1,0 +1,12 @@
+node_modules/
+out/
+.vercel/
+.env*
+.stay
+.claude/
+.DS_Store
+# one-off migration files for the earlier hosted version
+seeds/*-docs/
+seeds/trip2-sets.json
+seeds/trip2-dels.json
+seeds/docs/

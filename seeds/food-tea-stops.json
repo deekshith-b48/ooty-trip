@@ -1,0 +1,167 @@
+{
+"_about": "Seeds for the 25–27 Dec trip (Fri 3 a.m. start, Livora Mettupalayam 2 nights, home Sun by about 20:00–21:00). Day 0=Fri 25, 1=Sat 26, 2=Sun 27. Unverified planning material: check hours, fees and timings. Reel sources: roamxindia, bockaastays, hennashanid, aanu_gram.",
+"spots": [
+{
+"id": "seed-maddur-tiffanys",
+"name": "Tea and rest break near Maddur",
+"area": "Maddur, Bengaluru–Mysuru highway",
+"tags": [
+"tea",
+"food"
+],
+"day": 0,
+"time": "05:30",
+"note": "A first break about 2.5 hours into the drive. Maddur Tiffany’s is famous for vada and coffee but may not be open at this hour; otherwise use any busy highway stop. Swap drivers here."
+},
+{
+"id": "seed-mysuru-breakfast",
+"name": "Mysuru tiffin breakfast",
+"area": "Mysuru",
+"tags": [
+"food"
+],
+"day": 0,
+"time": "06:30",
+"note": "A travel guide lists Gayatri Tiffin Room for South Indian breakfast; hours not verified. Time the stop so you enter the forest road after 06:00."
+},
+{
+"id": "seed-gundlupet-stop",
+"name": "Fuel, tea and snacks at Gundlupet",
+"area": "Gundlupet",
+"tags": [
+"tea",
+"quick"
+],
+"day": 0,
+"time": "07:45",
+"note": "Fill the tank and take a tea break before Bandipur and Mudumalai. Do not stop inside the forest sections."
+},
+{
+"id": "seed-gudalur-lunch",
+"name": "Chai and dosa at a local eatery",
+"area": "Gudalur",
+"tags": [
+"food",
+"tea"
+],
+"day": 0,
+"time": "11:00",
+"note": "Guides mention small local places serving home-style dosa and chai. No shop verified, so pick a busy, clean one."
+},
+{
+"id": "nahar",
+"name": "Nahar’s Chandan Vegetarian Restaurant",
+"area": "Ooty",
+"tags": [
+"food"
+],
+"day": 0,
+"time": "13:00",
+"note": "Also in the Places library. A sit-down lunch after the long drive; expect a wait on Christmas Day."
+},
+{
+"id": "seed-fri-dinner",
+"name": "Early dinner near Livora",
+"area": "Mettupalayam",
+"tags": [
+"food"
+],
+"day": 0,
+"time": "19:00",
+"note": "Not chosen yet. Ask the stay for a recent suggestion; keep it early after the 3 a.m. start."
+},
+{
+"id": "seed-sat-breakfast",
+"name": "Breakfast before the drive up",
+"area": "Mettupalayam",
+"tags": [
+"food",
+"tea"
+],
+"day": 1,
+"time": "07:15",
+"note": "At the stay or a nearby place; check what time the stay serves. Fill a flask for the hills."
+},
+{
+"id": "lakshmi",
+"name": "Sri Lakshmi Cafe",
+"area": "Church Hill Road, Bedford, Coonoor",
+"tags": [
+"food"
+],
+"day": 1,
+"time": "13:15",
+"note": "Also in the Places library. Lunch if open; it is better known for breakfast, so Hopscotch is the alternative."
+},
+{
+"id": "bedford",
+"name": "Bedford area chai",
+"area": "Coonoor",
+"tags": [
+"food",
+"rest",
+"tea"
+],
+"day": 1,
+"time": "15:00",
+"note": "Also in the Places library. An easy chai before the drive back down; leave Coonoor by about 15:30."
+},
+{
+"id": "seed-sat-dinner",
+"name": "Early dinner near Livora",
+"area": "Mettupalayam",
+"tags": [
+"food"
+],
+"day": 1,
+"time": "19:00",
+"note": "Not chosen yet. Keep it light and early before the long Sunday drive."
+},
+{
+"id": "hopscotch",
+"name": "Hopscotch (alternative lunch)",
+"area": "Figure of 8 Road, Coonoor",
+"tags": [
+"food"
+],
+"day": null,
+"time": null,
+"note": "Also in the Places library. An alternative to Sri Lakshmi Cafe for Saturday lunch, if open."
+},
+{
+"id": "seed-sun-breakfast",
+"name": "Slow breakfast",
+"area": "Mettupalayam",
+"tags": [
+"food",
+"tea"
+],
+"day": 2,
+"time": "07:30",
+"note": "At the stay or nearby, before checkout at 10:30."
+},
+{
+"id": "seed-sun-lunch",
+"name": "Lunch on the highway near Salem",
+"area": "Salem area",
+"tags": [
+"food"
+],
+"day": 2,
+"time": "14:00",
+"note": "No place chosen. Pick a busy highway restaurant with parking; Coimbatore to Salem is about two hours of driving."
+},
+{
+"id": "seed-sun-tea",
+"name": "Tea break before the Bengaluru traffic",
+"area": "Krishnagiri or Hosur",
+"tags": [
+"tea",
+"quick"
+],
+"day": 2,
+"time": "17:30",
+"note": "A last stretch and swap of drivers before the Hosur and Bengaluru approach, which is usually slow on Sunday evening."
+}
+]
+}

@@ -1,0 +1,106 @@
+{
+"_about": "Seeds for the 25–27 Dec trip (Fri 3 a.m. start, Livora Mettupalayam 2 nights, home Sun by about 20:00–21:00). Day 0=Fri 25, 1=Sat 26, 2=Sun 27. Unverified planning material: check hours, fees and timings. Reel sources: roamxindia, bockaastays, hennashanid, aanu_gram.",
+"spots": [
+{
+"id": "seed-b-fri-garden",
+"name": "Botanical Garden instead of Doddabetta",
+"area": "Ooty",
+"tags": [
+"scenic",
+"rest"
+],
+"day": 0,
+"time": "14:15",
+"note": "Gardens still look good in mist or light drizzle. Verify closing time and ticket price.",
+"plan": "B"
+},
+{
+"id": "seed-b-fri-leave",
+"name": "Leave Ooty by 15:30 in fog or rain",
+"area": "Ooty to Mettupalayam",
+"tags": [
+"quick"
+],
+"day": 0,
+"time": "15:30",
+"note": "Fog and rain slow the Coonoor ghat. Start the descent early so the hairpins are done before dusk, and swap drivers if the day started at 3 a.m.",
+"plan": "B"
+},
+{
+"id": "seed-b-sat-sims",
+"name": "Sim’s Park earlier, indoors if it pours",
+"area": "Coonoor",
+"tags": [
+"scenic",
+"rest"
+],
+"day": 1,
+"time": "09:30",
+"note": "Gardens work in mist or light rain. Do this first if the viewpoints are fogged in.",
+"plan": "B"
+},
+{
+"id": "seed-b-sat-station",
+"name": "Coonoor station and steam engine, earlier",
+"area": "Coonoor",
+"tags": [
+"heritage",
+"photo"
+],
+"day": 1,
+"time": "11:30",
+"note": "Steam against fog makes good photos. Check the timetable; an engine is not guaranteed.",
+"plan": "B"
+},
+{
+"id": "seed-b-sat-early",
+"name": "Back to Mettupalayam by 15:00",
+"area": "Coonoor to Mettupalayam",
+"tags": [
+"quick",
+"rest"
+],
+"day": 1,
+"time": "15:00",
+"note": "If the weather has not cleared by lunch, head down early and rest before Sunday’s long drive.",
+"plan": "B"
+},
+{
+"id": "seed-b-sun-check",
+"name": "Check forecast and traffic before leaving",
+"area": "Mettupalayam",
+"tags": [
+"quick"
+],
+"day": 2,
+"time": "06:30",
+"note": "Look at the forecast, Google Maps traffic on the Salem and Krishnagiri road, and any road alert. Fill fuel on Saturday evening so Sunday has no early rush.",
+"plan": "B"
+},
+{
+"id": "seed-b-sun-latest",
+"name": "Latest comfortable departure",
+"area": "Mettupalayam",
+"tags": [
+"quick"
+],
+"day": 2,
+"time": "13:00",
+"note": "Estimate only: about 7–8 hours to Peenya with breaks, so a 13:00 start lands around 21:00. Confirm drive times on Maps; leave earlier in heavy rain.",
+"plan": "B"
+},
+{
+"id": "seed-b-sun-break",
+"name": "Extra break in heavy rain",
+"area": "Salem area",
+"tags": [
+"rest",
+"quick"
+],
+"day": 2,
+"time": "15:30",
+"note": "Do not push through a downpour or when the driver is tired after Friday’s 3 a.m. start. A longer break costs less than a mistake.",
+"plan": "B"
+}
+]
+}

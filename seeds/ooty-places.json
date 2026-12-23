@@ -1,0 +1,271 @@
+{
+"_about": "Seeds for the 25–27 Dec trip (Fri 3 a.m. start, Livora Mettupalayam 2 nights, home Sun by about 20:00–21:00). Day 0=Fri 25, 1=Sat 26, 2=Sun 27. Unverified planning material: check hours, fees and timings. Reel sources: roamxindia, bockaastays, hennashanid, aanu_gram.",
+"spots": [
+{
+"id": "seed-wild-road",
+"name": "Bandipur–Mudumalai forest road",
+"area": "Bandipur to Mudumalai",
+"tags": [
+"wild",
+"scenic"
+],
+"day": 0,
+"time": "08:15",
+"note": "Elephants and spotted deer seen from the road in the aanu_gram reel. Go only after the road opens at 06:00, stay in the car, never stop for or feed wildlife, and keep to the speed limit."
+},
+{
+"id": "seed-theppakadu",
+"name": "Elephant camp at Theppakadu (verify)",
+"area": "Mudumalai",
+"tags": [
+"wild",
+"quick"
+],
+"day": 0,
+"time": "10:15",
+"note": "The aanu_gram reel shows elephants being bathed and fed; it looks like this camp but I could not confirm. Check visiting hours and rules first, and skip it if you are behind."
+},
+{
+"id": "seed-doddabetta",
+"name": "Doddabetta Peak",
+"area": "Ooty",
+"tags": [
+"must",
+"view"
+],
+"day": 0,
+"time": "14:15",
+"note": "Signboard in the reels reads 2637 m. Go while the cloud is high. If it is fogged in, swap with the Botanical Garden. Seen in roamxindia and bockaastays reels. Verify hours and entry fee. Leave Ooty by about 15:45."
+},
+{
+"id": "seed-doddabetta-tea",
+"name": "Doddabetta tea factory and homemade chocolates",
+"area": "Doddabetta Road, Ooty",
+"tags": [
+"tea",
+"shop"
+],
+"day": 0,
+"time": "15:10",
+"note": "Optional, only if Doddabetta ran quickly. About 4 km from the peak. Tamil Nadu Tourism lists 10:00–18:00 and Rs 20, with chocolates on sale."
+},
+{
+"id": "dolphin",
+"name": "Dolphin’s Nose",
+"area": "Coonoor",
+"tags": [
+"view",
+"scenic",
+"photo"
+],
+"day": 1,
+"time": "08:15",
+"note": "Also in the Places library. Go first while the air is clear. Edge viewpoint; keep to marked areas."
+},
+{
+"id": "lambs",
+"name": "Lamb’s Rock",
+"area": "Coonoor",
+"tags": [
+"view",
+"scenic"
+],
+"day": 1,
+"time": "09:15",
+"note": "Also in the Places library. Viewpoint circuit with Dolphin’s Nose; skip if foggy."
+},
+{
+"id": "seed-highfield-tea",
+"name": "Highfield tea factory tour",
+"area": "Upper Coonoor",
+"tags": [
+"tea",
+"heritage"
+],
+"day": 1,
+"time": "10:45",
+"note": "Free guided tour per Lonely Planet; hours vary by source. Open on Saturday; reportedly closed on Mondays. Indoors, so it also works if the viewpoints are fogged in."
+},
+{
+"id": "sims",
+"name": "Sim’s Park",
+"area": "Coonoor",
+"tags": [
+"scenic",
+"rest"
+],
+"day": 1,
+"time": "12:00",
+"note": "Also in the Places library. Easy stop before lunch in Coonoor."
+},
+{
+"id": "seed-coonoor-station",
+"name": "Coonoor station and steam engine",
+"area": "Coonoor",
+"tags": [
+"heritage",
+"photo"
+],
+"day": 1,
+"time": "14:30",
+"note": "A steam engine at Coonoor station appears in the roamxindia reel. Check the timetable; an engine in the station is not guaranteed. Rides need separate booking and are not handled here."
+},
+{
+"id": "seed-mtp-station",
+"name": "Mettupalayam station (start of the hill train)",
+"area": "Mettupalayam",
+"tags": [
+"heritage",
+"photo",
+"quick"
+],
+"day": 2,
+"time": "08:15",
+"note": "Optional Sunday morning stroll before checkout; the Nilgiri Mountain Railway starts here. Check the train timetable; nothing is booked from this app."
+},
+{
+"id": "garden",
+"name": "Government Botanical Garden",
+"area": "Ooty",
+"tags": [
+"must",
+"scenic"
+],
+"day": null,
+"time": null,
+"note": "Also in the Places library. The fog backup for Doddabetta on Friday if you reach Ooty with time. Otherwise it needs an Ooty trip of its own."
+},
+{
+"id": "charing",
+"name": "Charing Cross",
+"area": "Ooty",
+"tags": [
+"shop",
+"food"
+],
+"day": null,
+"time": null,
+"note": "Also in the Places library. Only if you arrive early in Ooty on Friday; you need to head down the ghat by about 15:45. Reel idea: woollens, eucalyptus oil and spices."
+},
+{
+"id": "seed-ooty-lake",
+"name": "Ooty Lake boating",
+"area": "Ooty",
+"tags": [
+"scenic",
+"quick"
+],
+"day": null,
+"time": null,
+"note": "bockaastays suggests boating around 3:45 PM. With Friday’s early descent it only fits if Ooty is quick. Confirm the boat house closing time."
+},
+{
+"id": "seed-pine-forest",
+"name": "Pine Forest",
+"area": "Ooty",
+"tags": [
+"scenic",
+"photo"
+],
+"day": null,
+"time": null,
+"note": "First stop of the bockaastays Pykara day. From Mettupalayam it needs about 2 hours each way, so it only works if you add an Ooty night."
+},
+{
+"id": "seed-9th-mile",
+"name": "9th Mile shooting spot",
+"area": "Ooty",
+"tags": [
+"view",
+"photo"
+],
+"day": null,
+"time": null,
+"note": "Known for wide mountain views in the bockaastays reel. Part of the Pykara day; needs an Ooty night."
+},
+{
+"id": "seed-pykara-falls",
+"name": "Pykara Waterfalls",
+"area": "Pykara, Ooty",
+"tags": [
+"must",
+"scenic"
+],
+"day": null,
+"time": null,
+"note": "Cascades over red rock with a fenced walkway (hennashanid reel). About 2–2.5 hours each way from Mettupalayam, so it needs an Ooty night. Verify entry fee and hours."
+},
+{
+"id": "seed-pykara-lake",
+"name": "Pykara Lake and Boat House",
+"area": "Pykara, Ooty",
+"tags": [
+"scenic"
+],
+"day": null,
+"time": null,
+"note": "Misty lake with boats in the roamxindia reel and a boat house stop in bockaastays. Confirm boating times and ticket prices. Needs an Ooty night."
+},
+{
+"id": "seed-rose-garden",
+"name": "Rose Garden",
+"area": "Ooty",
+"tags": [
+"scenic",
+"photo"
+],
+"day": null,
+"time": null,
+"note": "Shown at noon in the bockaastays reel. Verify hours and season."
+},
+{
+"id": "seed-karnataka-garden",
+"name": "Karnataka Garden hanging bridge",
+"area": "Ooty",
+"tags": [
+"photo",
+"quick"
+],
+"day": null,
+"time": null,
+"note": "Hanging bridge in the bockaastays reel. A quick add-on if you are in Ooty."
+},
+{
+"id": "seed-saint-monica",
+"name": "Saint Monica Lake (verify location)",
+"area": "Nilgiris",
+"tags": [
+"hidden",
+"scenic"
+],
+"day": null,
+"time": null,
+"note": "Named in the roamxindia reel as a foggy lake with trails; I could not confirm where it is. Check on Maps before planning."
+},
+{
+"id": "seed-nilgiri-road",
+"name": "Misty tea-garden road",
+"area": "Nilgiris",
+"tags": [
+"hidden",
+"scenic",
+"photo"
+],
+"day": null,
+"time": null,
+"note": "Labelled Nilgiri in the roamxindia reel: a quiet road between tea bushes in fog. Exact road not named. Good for a slow drive between Mettupalayam and Coonoor."
+},
+{
+"id": "seed-nmr-ride",
+"name": "Nilgiri Mountain Railway ride",
+"area": "Mettupalayam to Coonoor",
+"tags": [
+"heritage",
+"must"
+],
+"day": null,
+"time": null,
+"note": "The toy train starts at Mettupalayam, right by your stay, and is in two reels. Ticketing and timings need your own check; this app books nothing. With a car, a one-way ride needs a plan for who drives."
+}
+]
+}

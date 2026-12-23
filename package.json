@@ -1,0 +1,16 @@
+{
+  "name": "ooty-trip",
+  "private": true,
+  "description": "Winter Escape to Ooty: a private trip planner",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node tools/dev.cjs",
+    "test": "for t in tests/test-*.cjs; do node $t || exit 1; done",
+    "deploy": "node tools/setup.cjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.1"
+  }
+}

@@ -1,0 +1,893 @@
+{
+ "spots/bedford": {
+  "area": "Coonoor",
+  "at": 1797875941502,
+  "by": "owner",
+  "day": 1,
+  "name": "Bedford area chai",
+  "note": "Also in the Places library. An easy chai before the drive back down; leave Coonoor by about 15:30.",
+  "order": 1797875941502,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food",
+   "rest",
+   "tea"
+  ],
+  "time": "15:00"
+ },
+ "spots/charing": {
+  "area": "Ooty",
+  "at": 1797875941483,
+  "by": "owner",
+  "day": null,
+  "name": "Charing Cross",
+  "note": "Also in the Places library. Only if you arrive early in Ooty on Friday; you need to head down the ghat by about 15:45. Reel idea: woollens, eucalyptus oil and spices.",
+  "order": 1797875941483,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "shop",
+   "food"
+  ],
+  "time": null
+ },
+ "spots/dolphin": {
+  "area": "Coonoor",
+  "at": 1797875941476,
+  "by": "owner",
+  "day": 1,
+  "name": "Dolphin’s Nose",
+  "note": "Also in the Places library. Go first while the air is clear. Edge viewpoint; keep to marked areas.",
+  "order": 1797875941476,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "view",
+   "scenic",
+   "photo"
+  ],
+  "time": "08:15"
+ },
+ "spots/garden": {
+  "area": "Ooty",
+  "at": 1797875941482,
+  "by": "owner",
+  "day": null,
+  "name": "Government Botanical Garden",
+  "note": "Also in the Places library. The fog backup for Doddabetta on Friday if you reach Ooty with time. Otherwise it needs an Ooty trip of its own.",
+  "order": 1797875941482,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "must",
+   "scenic"
+  ],
+  "time": null
+ },
+ "spots/hopscotch": {
+  "area": "Figure of 8 Road, Coonoor",
+  "at": 1797875941504,
+  "by": "owner",
+  "day": null,
+  "name": "Hopscotch (alternative lunch)",
+  "note": "Also in the Places library. An alternative to Sri Lakshmi Cafe for Saturday lunch, if open.",
+  "order": 1797875941504,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food"
+  ],
+  "time": null
+ },
+ "spots/lakshmi": {
+  "area": "Church Hill Road, Bedford, Coonoor",
+  "at": 1797875941501,
+  "by": "owner",
+  "day": 1,
+  "name": "Sri Lakshmi Cafe",
+  "note": "Also in the Places library. Lunch if open; it is better known for breakfast, so Hopscotch is the alternative.",
+  "order": 1797875941501,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food"
+  ],
+  "time": "13:15"
+ },
+ "spots/lambs": {
+  "area": "Coonoor",
+  "at": 1797875941477,
+  "by": "owner",
+  "day": 1,
+  "name": "Lamb’s Rock",
+  "note": "Also in the Places library. Viewpoint circuit with Dolphin’s Nose; skip if foggy.",
+  "order": 1797875941477,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "view",
+   "scenic"
+  ],
+  "time": "09:15"
+ },
+ "spots/nahar": {
+  "area": "Ooty",
+  "at": 1797875941498,
+  "by": "owner",
+  "day": 0,
+  "name": "Nahar’s Chandan Vegetarian Restaurant",
+  "note": "Also in the Places library. A sit-down lunch after the long drive; expect a wait on Christmas Day.",
+  "order": 1797875941498,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food"
+  ],
+  "time": "13:00"
+ },
+ "spots/seed-9th-mile": {
+  "area": "Ooty",
+  "at": 1797875941486,
+  "by": "owner",
+  "day": null,
+  "name": "9th Mile shooting spot",
+  "note": "Known for wide mountain views in the bockaastays reel. Part of the Pykara day; needs an Ooty night.",
+  "order": 1797875941486,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "view",
+   "photo"
+  ],
+  "time": null
+ },
+ "spots/seed-b-fri-garden": {
+  "area": "Ooty",
+  "at": 1797875941508,
+  "by": "owner",
+  "day": 0,
+  "name": "Botanical Garden instead of Doddabetta",
+  "note": "Gardens still look good in mist or light drizzle. Verify closing time and ticket price.",
+  "order": 1797875941508,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "scenic",
+   "rest"
+  ],
+  "time": "14:15"
+ },
+ "spots/seed-b-fri-leave": {
+  "area": "Ooty to Mettupalayam",
+  "at": 1797875941509,
+  "by": "owner",
+  "day": 0,
+  "name": "Leave Ooty by 15:30 in fog or rain",
+  "note": "Fog and rain slow the Coonoor ghat. Start the descent early so the hairpins are done before dusk, and swap drivers if the day started at 3 a.m.",
+  "order": 1797875941509,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "quick"
+  ],
+  "time": "15:30"
+ },
+ "spots/seed-b-sat-early": {
+  "area": "Coonoor to Mettupalayam",
+  "at": 1797875941512,
+  "by": "owner",
+  "day": 1,
+  "name": "Back to Mettupalayam by 15:00",
+  "note": "If the weather has not cleared by lunch, head down early and rest before Sunday’s long drive.",
+  "order": 1797875941512,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "quick",
+   "rest"
+  ],
+  "time": "15:00"
+ },
+ "spots/seed-b-sat-sims": {
+  "area": "Coonoor",
+  "at": 1797875941510,
+  "by": "owner",
+  "day": 1,
+  "name": "Sim’s Park earlier, indoors if it pours",
+  "note": "Gardens work in mist or light rain. Do this first if the viewpoints are fogged in.",
+  "order": 1797875941510,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "scenic",
+   "rest"
+  ],
+  "time": "09:30"
+ },
+ "spots/seed-b-sat-station": {
+  "area": "Coonoor",
+  "at": 1797875941511,
+  "by": "owner",
+  "day": 1,
+  "name": "Coonoor station and steam engine, earlier",
+  "note": "Steam against fog makes good photos. Check the timetable; an engine is not guaranteed.",
+  "order": 1797875941511,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "heritage",
+   "photo"
+  ],
+  "time": "11:30"
+ },
+ "spots/seed-b-sun-break": {
+  "area": "Salem area",
+  "at": 1797875941515,
+  "by": "owner",
+  "day": 2,
+  "name": "Extra break in heavy rain",
+  "note": "Do not push through a downpour or when the driver is tired after Friday’s 3 a.m. start. A longer break costs less than a mistake.",
+  "order": 1797875941515,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "rest",
+   "quick"
+  ],
+  "time": "15:30"
+ },
+ "spots/seed-b-sun-check": {
+  "area": "Mettupalayam",
+  "at": 1797875941513,
+  "by": "owner",
+  "day": 2,
+  "name": "Check forecast and traffic before leaving",
+  "note": "Look at the forecast, Google Maps traffic on the Salem and Krishnagiri road, and any road alert. Fill fuel on Saturday evening so Sunday has no early rush.",
+  "order": 1797875941513,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "quick"
+  ],
+  "time": "06:30"
+ },
+ "spots/seed-b-sun-latest": {
+  "area": "Mettupalayam",
+  "at": 1797875941514,
+  "by": "owner",
+  "day": 2,
+  "name": "Latest comfortable departure",
+  "note": "Estimate only: about 7–8 hours to Peenya with breaks, so a 13:00 start lands around 21:00. Confirm drive times on Maps; leave earlier in heavy rain.",
+  "order": 1797875941514,
+  "plan": "B",
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "quick"
+  ],
+  "time": "13:00"
+ },
+ "spots/seed-coonoor-station": {
+  "area": "Coonoor",
+  "at": 1797875941480,
+  "by": "owner",
+  "day": 1,
+  "name": "Coonoor station and steam engine",
+  "note": "A steam engine at Coonoor station appears in the roamxindia reel. Check the timetable; an engine in the station is not guaranteed. Rides need separate booking and are not handled here.",
+  "order": 1797875941480,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "heritage",
+   "photo"
+  ],
+  "time": "14:30"
+ },
+ "spots/seed-doddabetta": {
+  "area": "Ooty",
+  "at": 1797875941474,
+  "by": "owner",
+  "day": 0,
+  "name": "Doddabetta Peak",
+  "note": "Signboard in the reels reads 2637 m. Go while the cloud is high. If it is fogged in, swap with the Botanical Garden. Seen in roamxindia and bockaastays reels. Verify hours and entry fee. Leave Ooty by about 15:45.",
+  "order": 1797875941474,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "must",
+   "view"
+  ],
+  "time": "14:15"
+ },
+ "spots/seed-doddabetta-tea": {
+  "area": "Doddabetta Road, Ooty",
+  "at": 1797875941475,
+  "by": "owner",
+  "day": 0,
+  "name": "Doddabetta tea factory and homemade chocolates",
+  "note": "Optional, only if Doddabetta ran quickly. About 4 km from the peak. Tamil Nadu Tourism lists 10:00–18:00 and Rs 20, with chocolates on sale.",
+  "order": 1797875941475,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "tea",
+   "shop"
+  ],
+  "time": "15:10"
+ },
+ "spots/seed-fri-dinner": {
+  "area": "Mettupalayam",
+  "at": 1797875941499,
+  "by": "owner",
+  "day": 0,
+  "name": "Early dinner near Livora",
+  "note": "Not chosen yet. Ask the stay for a recent suggestion; keep it early after the 3 a.m. start.",
+  "order": 1797875941499,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food"
+  ],
+  "time": "19:00"
+ },
+ "spots/seed-gudalur-lunch": {
+  "area": "Gudalur",
+  "at": 1797875941497,
+  "by": "owner",
+  "day": 0,
+  "name": "Chai and dosa at a local eatery",
+  "note": "Guides mention small local places serving home-style dosa and chai. No shop verified, so pick a busy, clean one.",
+  "order": 1797875941497,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food",
+   "tea"
+  ],
+  "time": "11:00"
+ },
+ "spots/seed-gundlupet-stop": {
+  "area": "Gundlupet",
+  "at": 1797875941496,
+  "by": "owner",
+  "day": 0,
+  "name": "Fuel, tea and snacks at Gundlupet",
+  "note": "Fill the tank and take a tea break before Bandipur and Mudumalai. Do not stop inside the forest sections.",
+  "order": 1797875941496,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "tea",
+   "quick"
+  ],
+  "time": "07:45"
+ },
+ "spots/seed-highfield-tea": {
+  "area": "Upper Coonoor",
+  "at": 1797875941478,
+  "by": "owner",
+  "day": 1,
+  "name": "Highfield tea factory tour",
+  "note": "Free guided tour per Lonely Planet; hours vary by source. Open on Saturday; reportedly closed on Mondays. Indoors, so it also works if the viewpoints are fogged in.",
+  "order": 1797875941478,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "tea",
+   "heritage"
+  ],
+  "time": "10:45"
+ },
+ "spots/seed-karnataka-garden": {
+  "area": "Ooty",
+  "at": 1797875941490,
+  "by": "owner",
+  "day": null,
+  "name": "Karnataka Garden hanging bridge",
+  "note": "Hanging bridge in the bockaastays reel. A quick add-on if you are in Ooty.",
+  "order": 1797875941490,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "photo",
+   "quick"
+  ],
+  "time": null
+ },
+ "spots/seed-maddur-tiffanys": {
+  "area": "Maddur, Bengaluru–Mysuru highway",
+  "at": 1797875941494,
+  "by": "owner",
+  "day": 0,
+  "name": "Tea and rest break near Maddur",
+  "note": "A first break about 2.5 hours into the drive. Maddur Tiffany’s is famous for vada and coffee but may not be open at this hour; otherwise use any busy highway stop. Swap drivers here.",
+  "order": 1797875941494,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "tea",
+   "food"
+  ],
+  "time": "05:30"
+ },
+ "spots/seed-mtp-station": {
+  "area": "Mettupalayam",
+  "at": 1797875941481,
+  "by": "owner",
+  "day": 2,
+  "name": "Mettupalayam station (start of the hill train)",
+  "note": "Optional Sunday morning stroll before checkout; the Nilgiri Mountain Railway starts here. Check the train timetable; nothing is booked from this app.",
+  "order": 1797875941481,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "heritage",
+   "photo",
+   "quick"
+  ],
+  "time": "08:15"
+ },
+ "spots/seed-mysuru-breakfast": {
+  "area": "Mysuru",
+  "at": 1797875941495,
+  "by": "owner",
+  "day": 0,
+  "name": "Mysuru tiffin breakfast",
+  "note": "A travel guide lists Gayatri Tiffin Room for South Indian breakfast; hours not verified. Time the stop so you enter the forest road after 06:00.",
+  "order": 1797875941495,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food"
+  ],
+  "time": "06:30"
+ },
+ "spots/seed-nilgiri-road": {
+  "area": "Nilgiris",
+  "at": 1797875941492,
+  "by": "owner",
+  "day": null,
+  "name": "Misty tea-garden road",
+  "note": "Labelled Nilgiri in the roamxindia reel: a quiet road between tea bushes in fog. Exact road not named. Good for a slow drive between Mettupalayam and Coonoor.",
+  "order": 1797875941492,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "hidden",
+   "scenic",
+   "photo"
+  ],
+  "time": null
+ },
+ "spots/seed-nmr-ride": {
+  "area": "Mettupalayam to Coonoor",
+  "at": 1797875941493,
+  "by": "owner",
+  "day": null,
+  "name": "Nilgiri Mountain Railway ride",
+  "note": "The toy train starts at Mettupalayam, right by your stay, and is in two reels. Ticketing and timings need your own check; this app books nothing. With a car, a one-way ride needs a plan for who drives.",
+  "order": 1797875941493,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "heritage",
+   "must"
+  ],
+  "time": null
+ },
+ "spots/seed-ooty-lake": {
+  "area": "Ooty",
+  "at": 1797875941484,
+  "by": "owner",
+  "day": null,
+  "name": "Ooty Lake boating",
+  "note": "bockaastays suggests boating around 3:45 PM. With Friday’s early descent it only fits if Ooty is quick. Confirm the boat house closing time.",
+  "order": 1797875941484,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "scenic",
+   "quick"
+  ],
+  "time": null
+ },
+ "spots/seed-pine-forest": {
+  "area": "Ooty",
+  "at": 1797875941485,
+  "by": "owner",
+  "day": null,
+  "name": "Pine Forest",
+  "note": "First stop of the bockaastays Pykara day. From Mettupalayam it needs about 2 hours each way, so it only works if you add an Ooty night.",
+  "order": 1797875941485,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "scenic",
+   "photo"
+  ],
+  "time": null
+ },
+ "spots/seed-pykara-falls": {
+  "area": "Pykara, Ooty",
+  "at": 1797875941487,
+  "by": "owner",
+  "day": null,
+  "name": "Pykara Waterfalls",
+  "note": "Cascades over red rock with a fenced walkway (hennashanid reel). About 2–2.5 hours each way from Mettupalayam, so it needs an Ooty night. Verify entry fee and hours.",
+  "order": 1797875941487,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "must",
+   "scenic"
+  ],
+  "time": null
+ },
+ "spots/seed-pykara-lake": {
+  "area": "Pykara, Ooty",
+  "at": 1797875941488,
+  "by": "owner",
+  "day": null,
+  "name": "Pykara Lake and Boat House",
+  "note": "Misty lake with boats in the roamxindia reel and a boat house stop in bockaastays. Confirm boating times and ticket prices. Needs an Ooty night.",
+  "order": 1797875941488,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "scenic"
+  ],
+  "time": null
+ },
+ "spots/seed-rose-garden": {
+  "area": "Ooty",
+  "at": 1797875941489,
+  "by": "owner",
+  "day": null,
+  "name": "Rose Garden",
+  "note": "Shown at noon in the bockaastays reel. Verify hours and season.",
+  "order": 1797875941489,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "scenic",
+   "photo"
+  ],
+  "time": null
+ },
+ "spots/seed-saint-monica": {
+  "area": "Nilgiris",
+  "at": 1797875941491,
+  "by": "owner",
+  "day": null,
+  "name": "Saint Monica Lake (verify location)",
+  "note": "Named in the roamxindia reel as a foggy lake with trails; I could not confirm where it is. Check on Maps before planning.",
+  "order": 1797875941491,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "hidden",
+   "scenic"
+  ],
+  "time": null
+ },
+ "spots/seed-sat-breakfast": {
+  "area": "Mettupalayam",
+  "at": 1797875941500,
+  "by": "owner",
+  "day": 1,
+  "name": "Breakfast before the drive up",
+  "note": "At the stay or a nearby place; check what time the stay serves. Fill a flask for the hills.",
+  "order": 1797875941500,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food",
+   "tea"
+  ],
+  "time": "07:15"
+ },
+ "spots/seed-sat-dinner": {
+  "area": "Mettupalayam",
+  "at": 1797875941503,
+  "by": "owner",
+  "day": 1,
+  "name": "Early dinner near Livora",
+  "note": "Not chosen yet. Keep it light and early before the long Sunday drive.",
+  "order": 1797875941503,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food"
+  ],
+  "time": "19:00"
+ },
+ "spots/seed-sun-breakfast": {
+  "area": "Mettupalayam",
+  "at": 1797875941505,
+  "by": "owner",
+  "day": 2,
+  "name": "Slow breakfast",
+  "note": "At the stay or nearby, before checkout at 10:30.",
+  "order": 1797875941505,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food",
+   "tea"
+  ],
+  "time": "07:30"
+ },
+ "spots/seed-sun-lunch": {
+  "area": "Salem area",
+  "at": 1797875941506,
+  "by": "owner",
+  "day": 2,
+  "name": "Lunch on the highway near Salem",
+  "note": "No place chosen. Pick a busy highway restaurant with parking; Coimbatore to Salem is about two hours of driving.",
+  "order": 1797875941506,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "food"
+  ],
+  "time": "14:00"
+ },
+ "spots/seed-sun-tea": {
+  "area": "Krishnagiri or Hosur",
+  "at": 1797875941507,
+  "by": "owner",
+  "day": 2,
+  "name": "Tea break before the Bengaluru traffic",
+  "note": "A last stretch and swap of drivers before the Hosur and Bengaluru approach, which is usually slow on Sunday evening.",
+  "order": 1797875941507,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "tea",
+   "quick"
+  ],
+  "time": "17:30"
+ },
+ "spots/seed-theppakadu": {
+  "area": "Mudumalai",
+  "at": 1797875941473,
+  "by": "owner",
+  "day": 0,
+  "name": "Elephant camp at Theppakadu (verify)",
+  "note": "The aanu_gram reel shows elephants being bathed and fed; it looks like this camp but I could not confirm. Check visiting hours and rules first, and skip it if you are behind.",
+  "order": 1797875941473,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "wild",
+   "quick"
+  ],
+  "time": "10:15"
+ },
+ "spots/seed-wild-road": {
+  "area": "Bandipur to Mudumalai",
+  "at": 1797875941472,
+  "by": "owner",
+  "day": 0,
+  "name": "Bandipur–Mudumalai forest road",
+  "note": "Elephants and spotted deer seen from the road in the aanu_gram reel. Go only after the road opens at 06:00, stay in the car, never stop for or feed wildlife, and keep to the speed limit.",
+  "order": 1797875941472,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "wild",
+   "scenic"
+  ],
+  "time": "08:15"
+ },
+ "spots/sims": {
+  "area": "Coonoor",
+  "at": 1797875941479,
+  "by": "owner",
+  "day": 1,
+  "name": "Sim’s Park",
+  "note": "Also in the Places library. Easy stop before lunch in Coonoor.",
+  "order": 1797875941479,
+  "status": "todo",
+  "t": null,
+  "tags": [
+   "scenic",
+   "rest"
+  ],
+  "time": "12:00"
+ },
+ "packing/seed-c0": {
+  "assignee": null,
+  "at": 1793992825627,
+  "by": "owner",
+  "done": false,
+  "text": "Sleep early Thursday and agree driver swaps for the 03:00 Friday start"
+ },
+ "packing/seed-c1": {
+  "assignee": null,
+  "at": 1793992825628,
+  "by": "owner",
+  "done": false,
+  "text": "Confirm Livora check-in time, parking and the Friday and Saturday nights"
+ },
+ "packing/seed-c2": {
+  "assignee": null,
+  "at": 1793992825629,
+  "by": "owner",
+  "done": false,
+  "text": "Check Nilgiris e-pass and current road restrictions"
+ },
+ "packing/seed-c3": {
+  "assignee": null,
+  "at": 1793992825630,
+  "by": "owner",
+  "done": false,
+  "text": "Check tyres, brakes, spare wheel, FASTag and documents"
+ },
+ "packing/seed-c4": {
+  "assignee": null,
+  "at": 1793992825631,
+  "by": "owner",
+  "done": false,
+  "text": "Recheck weather, viewpoint access and opening times"
+ },
+ "packing/seed-c5": {
+  "assignee": null,
+  "at": 1793992825632,
+  "by": "owner",
+  "done": false,
+  "text": "Pack warm layers for Ooty, water and compact luggage"
+ },
+ "packing/seed-cold-01": {
+  "assignee": null,
+  "at": 1797873601988,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Thermal innerwear, one set for each person"
+ },
+ "packing/seed-cold-02": {
+  "assignee": null,
+  "at": 1797873601989,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Fleece or woollen sweater (two layers beat one thick one)"
+ },
+ "packing/seed-cold-03": {
+  "assignee": null,
+  "at": 1797873601990,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Windproof jacket"
+ },
+ "packing/seed-cold-04": {
+  "assignee": null,
+  "at": 1797873601991,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Woollen cap or beanie"
+ },
+ "packing/seed-cold-05": {
+  "assignee": null,
+  "at": 1797873601992,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Gloves"
+ },
+ "packing/seed-cold-06": {
+  "assignee": null,
+  "at": 1797873601993,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Muffler or scarf"
+ },
+ "packing/seed-cold-07": {
+  "assignee": null,
+  "at": 1797873601994,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Woollen socks, two pairs each"
+ },
+ "packing/seed-cold-08": {
+  "assignee": null,
+  "at": 1797873601995,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Warm night clothes: full-sleeve top and track pants"
+ },
+ "packing/seed-cold-09": {
+  "assignee": null,
+  "at": 1797873601996,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Closed shoes with grip for wet, slippery paths"
+ },
+ "packing/seed-cold-10": {
+  "assignee": null,
+  "at": 1797873601997,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Moisturiser and lip balm for the cold, dry air"
+ },
+ "packing/seed-cold-11": {
+  "assignee": null,
+  "at": 1797873601998,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Flask for hot water or tea"
+ },
+ "packing/seed-cold-12": {
+  "assignee": null,
+  "at": 1797873601999,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Torch and a power bank"
+ },
+ "packing/seed-cold-13": {
+  "assignee": null,
+  "at": 1797873602000,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Rain jacket or small umbrella for mist and drizzle"
+ },
+ "packing/seed-cold-14": {
+  "assignee": null,
+  "at": 1797873602001,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Medicines: cold and cough, your regular ones, motion sickness"
+ },
+ "packing/seed-cold-15": {
+  "assignee": null,
+  "at": 1797873602002,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Ask each stay about hot water, a heater and extra blankets before you arrive"
+ },
+ "packing/seed-cold-16": {
+  "assignee": null,
+  "at": 1797873602003,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Car: a cloth for misted windows and one blanket"
+ },
+ "packing/seed-cold-17": {
+  "assignee": null,
+  "at": 1797876000001,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Light cotton clothes for warm nights at Mettupalayam"
+ },
+ "packing/seed-cold-18": {
+  "assignee": null,
+  "at": 1797876000002,
+  "by": "owner",
+  "done": false,
+  "group": "Cold nights",
+  "text": "Caffeine, snacks and a charged phone for the 3 a.m. start; agree who drives first"
+ }
+}

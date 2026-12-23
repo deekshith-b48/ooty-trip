@@ -1,0 +1,11 @@
+{"db":{"rules":[
+{"path":"","read":"interact","write":"owner"},
+{"path":"entries","write":"interact"},
+{"path":"history","write":"interact"},
+{"path":"board","write":"interact"},
+{"path":"packing","write":"interact"},
+{"path":"spots","write":"interact"},
+{"path":"votes","read":"interact","write":"owner"},
+{"path":"votes/{self}","write":"interact"},
+{"path":"claims","read":"interact","write":"owner"},
+{"path":"claims/{self}","write":"interact"}]},"user":{},"downloads":true}
