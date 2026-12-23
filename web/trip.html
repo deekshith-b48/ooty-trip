@@ -74,10 +74,13 @@ const stay=()=>`<h2>Where we stay</h2><p>${esc(T.stay)}</p><p>Friday and Saturda
 
 const PARTS={plan,weather,packing,crew,money,stay};
 function draw(){
-  if(!$('#plan'))$('#app').innerHTML=Object.keys(PARTS).map(id=>`<section id="${id}"></section>`).join('');
+  const first=!$('#plan');
+  if(first)$('#app').innerHTML=Object.keys(PARTS).map(id=>`<section id="${id}"></section>`).join('');
   for(const [id,f] of Object.entries(PARTS)){const el=$('#'+id),open=[...el.querySelectorAll('details')].map(d=>d.open);el.innerHTML=f();el.querySelectorAll('details').forEach((d,i)=>d.open=!!open[i])}
   $('#hello').textContent='Hi '+T.names[T.seat]+' · 25–27 December 2026 · view only';
   $('nav').hidden=$('footer').hidden=false;
+  // A shared link such as /trip#packing arrives before the sections exist, so go there now.
+  if(first&&location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
 }
 function joinFirst(){$('nav').hidden=$('footer').hidden=true;$('#app').innerHTML='<section><h2>Open your invite link first</h2><p>This phone has not joined the trip, or its seat was removed. Use the link the planner sent you, then come back here.</p></section>'}
 async function load(){
