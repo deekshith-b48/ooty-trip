@@ -19,7 +19,7 @@ const db={
   collection:p=>Object.assign(query(p),{doc:id=>db.doc(p+'/'+id)})};
 const downloads={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data]));a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return {status:'saved'}}};
 window.claude={use:async n=>n==='db'?db:n==='user'?{isOwner:async()=>true,id:async()=>'owner',can:async()=>true}:n==='downloads'?downloads:null};
-// Phone and computer stay in step.
-const sync=()=>{if(!document.hidden&&docs)load().catch(()=>{})};setInterval(sync,15000);document.addEventListener('visibilitychange',sync);
+// Phone and computer stay in step on opening. The timer is slow because the free storage plan counts every read.
+const sync=()=>{if(!document.hidden&&docs)load().catch(()=>{})};setInterval(sync,300000);document.addEventListener('visibilitychange',sync);
 document.addEventListener('click',async e=>{if(e.target.id==='web-out'){await call('/api/logout',{});location.reload()}});
 })();

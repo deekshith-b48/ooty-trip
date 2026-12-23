@@ -10,3 +10,4 @@ seeds/*-docs/
 seeds/trip2-sets.json
 seeds/trip2-dels.json
 seeds/docs/
+.vercel
