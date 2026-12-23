@@ -1,7 +1,7 @@
 /* The whole web backend as one pure function, so tests and the local server use the same code as Vercel.
    Everything stored is AES-256-GCM encrypted before it reaches the blob store. */
-const crypto=require('crypto'),fs=require('fs'),path=require('path'),assemble=require('../build.cjs');
-const DAYS=14,MAX=300000;
+const crypto=require('crypto'),fs=require('fs'),path=require('path'),assemble=require('../build.cjs'),view=require('./view.js');
+const DAYS=14,FRIEND_DAYS=30,MAX=300000;
 const page=f=>fs.readFileSync(path.join(__dirname,'..','web',f),'utf8');
 let appHtml=null;
 
@@ -13,6 +13,13 @@ const passOk=(pass,stored)=>{const [salt]=stored.split(':');return eq(hashPass(p
 // The passphrase hash is part of the signature, so changing the passphrase signs every device out.
 const sign=(exp,env)=>crypto.createHmac('sha256',env.SESSION_SECRET).update(exp+'|'+env.PASS_HASH).digest('base64url');
 function authed(headers,env){const m=/(?:^|;\s*)__Host-s=(\d+)\.([\w-]+)/.exec(headers.cookie||'');return !!m&&+m[1]>Date.now()&&eq(m[2],sign(m[1],env))}
+
+// A friend's session is tied to their card and to the invite link: freeing the seat or changing the link ends it.
+const signFriend=(exp,id,env)=>crypto.createHmac('sha256',env.SESSION_SECRET).update('friend|'+exp+'|'+id+'|'+env.JOIN_TOKEN).digest('base64url');
+function friendId(headers,env){const m=/(?:^|;\s*)__Host-f=(\d+)\.([\w-]+)\.([\w-]+)/.exec(headers.cookie||'');return m&&+m[1]>Date.now()&&eq(m[3],signFriend(m[1],m[2],env))?m[2]:null}
+const stayOf=env=>String(env.STAY_ADDRESS||'Livora, Mettupalayam').replace(/[^\w ,.\-\/]/g,'').trim();
+// The friend page reuses the app's forecast code; "module" makes that file stop after its pure functions.
+function tripPage(){const dist=f=>fs.readFileSync(path.join(__dirname,'..','dist',f),'utf8');return page('trip.html').replace('/*WEATHER*/',()=>'const module={};\n'+dist('weather-data.js')+'\n'+dist('weather.js'))}
 
 async function update(store,env,name,init,fn){
   const key=Buffer.from(env.DATA_KEY,'base64');
@@ -54,7 +61,7 @@ function friend(db,body){
   if(t===undefined)return 'All four friend seats are taken. Ask the planner.';
   const key=mine?mine[0]:'claims/friend-'+crypto.randomBytes(6).toString('hex');
   db.docs[key]={emoji:'',role:'',note:'',...(mine?mine[1]:{}),t,name,phone,photo,at:mine?mine[1].at:Date.now()};
-  return null;
+  return {id:key.slice('claims/'.length)};
 }
 
 const CSP="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob:; connect-src 'self' https://api.open-meteo.com; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
@@ -65,13 +72,21 @@ async function handle({method,path:p,headers,body},env,store){
   if(!env.DATA_KEY||!env.SESSION_SECRET||!env.PASS_HASH||!env.JOIN_TOKEN)return reply(503,'<!doctype html><meta charset="utf-8"><title>Setup needed</title><p>This planner is not set up yet. Run <code>node tools/setup.cjs</code>.</p>');
   if(method==='GET'){
     if(p==='/join')return reply(200,page('join.html'));
+    // The page holds no trip data; everything comes from /api/trip after the session check.
+    if(p==='/trip')return reply(200,tripPage());
+    if(p==='/api/trip'){
+      const owner=authed(headers,env),id=owner?null:friendId(headers,env);
+      if(!owner&&!id)return json(401,{error:'signed_out'});
+      const {docs}=(await trip(store,env)).obj,card=owner?null:docs['claims/'+id];
+      if(!owner&&!card)return json(401,{error:'signed_out'});
+      return json(200,view(docs,owner?0:card.t,stayOf(env)));
+    }
     if(p==='/api/db'){if(!authed(headers,env))return json(401,{error:'signed_out'});return json(200,{docs:(await trip(store,env)).obj.docs})}
     if(p!=='/')return json(404,{error:'not_found'});
     if(!authed(headers,env))return reply(200,page('login.html'));
     appHtml=appHtml||assemble({web:true});
-    const stay=String(env.STAY_ADDRESS||'Livora, Mettupalayam').replace(/[^\w ,.\-\/]/g,'').trim();
     const cfg='<script>window.WEB='+JSON.stringify({join:env.JOIN_TOKEN}).replace(/</g,'\\u003c')+'</script>';
-    return reply(200,appHtml.replaceAll('{{STAY}}',()=>stay).replace('<!--WEB-->',()=>cfg));
+    return reply(200,appHtml.replaceAll('{{STAY}}',()=>stayOf(env)).replace('<!--WEB-->',()=>cfg));
   }
   if(method!=='POST')return json(405,{error:'method'});
   // Same-origin JSON only: a form on another site cannot send this.
@@ -93,8 +108,10 @@ async function handle({method,path:p,headers,body},env,store){
   if(p==='/api/logout')return json(200,{ok:true},{'set-cookie':'__Host-s=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0'});
   if(p==='/api/join'){
     if(!eq(b.k||'',env.JOIN_TOKEN))return json(403,{error:'This invite link is not valid. Ask the planner for a new one.'});
-    let error=null;await trip(store,env,db=>{error=friend(db,b);return error?false:true});
-    return error?json(400,{error}):json(200,{ok:true});
+    let result=null;await trip(store,env,db=>{result=friend(db,b);return typeof result!=='string'});
+    if(typeof result==='string')return json(400,{error:result});
+    const exp=String(Date.now()+FRIEND_DAYS*864e5);
+    return json(200,{ok:true},{'set-cookie':`__Host-f=${exp}.${result.id}.${signFriend(exp,result.id,env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${FRIEND_DAYS*86400}`});
   }
   if(p==='/api/db'){
     if(!authed(headers,env))return json(401,{error:'signed_out'});
