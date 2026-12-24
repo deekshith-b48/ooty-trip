@@ -1,6 +1,6 @@
 /* Home: countdown / today card, quick actions, my balance, crew strip, wrap-up. Read-only over Ledger, Votes, Packing, Board. */
 const Home=(()=>{
-const root=document.getElementById('home-root'),C=ExpenseCore,START=new Date('2026-12-25T03:00:00+05:30'),END=new Date('2026-12-27T21:00:00+05:30');
+const root=document.getElementById('home-root'),C=ExpenseCore,START=new Date('2026-12-25T03:00:00+05:30'),END=new Date('2026-12-28T00:30:00+05:30');
 const fmt=v=>Ledger.fmt(v),I=n=>`<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 function hero(){const now=new Date();
   if(now<START){const ms=START-now,d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);return `<div class="hero-home"><small>DEPARTURE · FRI 25 DEC, 03:00 FROM PEENYA</small><h2>Countdown to the hills.</h2><div class="countdown" role="timer" aria-label="${d} days ${h} hours ${m} minutes to departure"><div><b>${d}</b>days</div><div><b>${h}</b>hours</div><div><b>${m}</b>min</div></div></div>`}

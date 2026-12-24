@@ -20,9 +20,9 @@
   "area": "Ooty",
   "at": 1797875941483,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "Charing Cross",
-  "note": "Also in the Places library. Only if there is time in Ooty on Saturday. Reel idea: woollens, eucalyptus oil and spices.",
+  "note": "Also in the Places library. Last shopping before the drive: woollens, eucalyptus oil and spices. Leave Ooty by 16:00.",
   "order": 1797875941483,
   "status": "todo",
   "t": null,
@@ -30,7 +30,7 @@
    "shop",
    "food"
   ],
-  "time": null
+  "time": "15:15"
  },
  "spots/dolphin": {
   "area": "Coonoor",
@@ -140,7 +140,7 @@
    "view",
    "photo"
   ],
-  "time": "10:00"
+  "time": "10:45"
  },
  "spots/seed-b-fri-garden": {
   "area": "Ooty",
@@ -257,15 +257,15 @@
   "tags": [
    "quick"
   ],
-  "time": "05:30"
+  "time": "06:30"
  },
  "spots/seed-b-sun-latest": {
   "area": "Mettupalayam",
   "at": 1797875941514,
   "by": "owner",
   "day": 2,
-  "name": "Running late? Skip the Pykara stops",
-  "note": "Drive from Ooty straight to Gudalur. Cross Mudumalai and Bandipur well before dark; night limits of about 9 pm–6 am are reported.",
+  "name": "Leave Ooty by 16:00, no later",
+  "note": "The forest road closes at night, reported as about 9 pm to 6 am. If you are running late, drop boating and shopping and go.",
   "order": 1797875941514,
   "plan": "B",
   "status": "todo",
@@ -273,7 +273,7 @@
   "tags": [
    "quick"
   ],
-  "time": "10:00"
+  "time": "15:00"
  },
  "spots/seed-coonoor-station": {
   "area": "Coonoor",
@@ -342,17 +342,17 @@
   "area": "Gudalur",
   "at": 1797875941497,
   "by": "owner",
-  "day": 2,
+  "day": null,
   "name": "Lunch at Gudalur",
   "note": "Guides mention small local places serving home-style dosa and chai. No shop verified, so pick a busy, clean one.",
   "order": 1797875941497,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "food",
    "tea"
   ],
-  "time": "12:30"
+  "time": null
  },
  "spots/seed-gundlupet-stop": {
   "area": "Gundlupet",
@@ -368,7 +368,7 @@
    "tea",
    "quick"
   ],
-  "time": "15:30"
+  "time": "19:15"
  },
  "spots/seed-highfield-tea": {
   "area": "Upper Coonoor",
@@ -487,9 +487,9 @@
   "area": "Ooty",
   "at": 1797875941484,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "Ooty Lake boating",
-  "note": "bockaastays suggests boating around 3:45 PM. On Saturday it only fits if the rest of Ooty is quick. Confirm the boat house closing time.",
+  "note": "An hour on the lake before leaving. Skip it if the queue is long, and confirm the boat house closing time.",
   "order": 1797875941484,
   "status": "todo",
   "t": null,
@@ -497,7 +497,7 @@
    "scenic",
    "quick"
   ],
-  "time": null
+  "time": "14:15"
  },
  "spots/seed-pine-forest": {
   "area": "Ooty",
@@ -505,7 +505,7 @@
   "by": "owner",
   "day": 2,
   "name": "Pine Forest",
-  "note": "A quick walk among tall pines on the road towards Pykara, on Sunday’s way home.",
+  "note": "A quick walk among tall pines on the road from Ooty towards Pykara.",
   "order": 1797875941485,
   "status": "todo",
   "t": null,
@@ -513,7 +513,7 @@
    "scenic",
    "photo"
   ],
-  "time": "09:30"
+  "time": "10:15"
  },
  "spots/seed-pykara-falls": {
   "area": "Pykara, Ooty",
@@ -537,14 +537,14 @@
   "by": "owner",
   "day": 2,
   "name": "Pykara Lake and Boat House",
-  "note": "Misty lake with a boat house on Sunday’s road. Skip boating if there is a queue, and leave by 11:15.",
+  "note": "Misty lake with a boat house. Leave by 12:15 to be back in Ooty for lunch.",
   "order": 1797875941488,
   "status": "todo",
   "t": null,
   "tags": [
    "scenic"
   ],
-  "time": "10:30"
+  "time": "11:15"
  },
  "spots/seed-rose-garden": {
   "area": "Ooty",
@@ -615,7 +615,7 @@
   "by": "owner",
   "day": 2,
   "name": "Breakfast in Coonoor",
-  "note": "On the climb after a 06:00 start. No place chosen; pick one that is open early.",
+  "note": "On the climb after a 07:00 start. No place chosen; pick one that is open early.",
   "order": 1797875941505,
   "status": "todo",
   "t": null,
@@ -623,7 +623,7 @@
    "food",
    "tea"
   ],
-  "time": "07:30"
+  "time": "08:30"
  },
  "spots/seed-sun-lunch": {
   "area": "Salem area",
@@ -660,17 +660,17 @@
   "area": "Mudumalai",
   "at": 1797875941473,
   "by": "owner",
-  "day": 2,
+  "day": null,
   "name": "Elephant camp at Theppakadu (verify)",
   "note": "The aanu_gram reel shows elephants being bathed and fed; it looks like this camp but I could not confirm. Check visiting hours and rules first, and skip it if you are behind.",
   "order": 1797875941473,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "wild",
    "quick"
   ],
-  "time": "13:30"
+  "time": null
  },
  "spots/seed-wild-road": {
   "area": "Bandipur to Mudumalai",
@@ -678,7 +678,7 @@
   "by": "owner",
   "day": 2,
   "name": "Bandipur–Mudumalai forest road",
-  "note": "Elephants and spotted deer seen from the road in the aanu_gram reel. Stay in the car, never stop for or feed wildlife, keep to the speed limit and be through well before dark.",
+  "note": "Likely after dusk. Drive slowly, stay in the car and never stop for or feed wildlife. Night limits of about 9 pm–6 am are reported.",
   "order": 1797875941472,
   "status": "todo",
   "t": null,
@@ -686,7 +686,7 @@
    "wild",
    "scenic"
   ],
-  "time": "14:15"
+  "time": "18:30"
  },
  "spots/sims": {
   "area": "Coonoor",
@@ -1162,19 +1162,34 @@
   "at": 1798097910234
  },
  "spots/seed-z-mysuru-tea": {
-  "name": "Short break at Mysuru",
+  "name": "Dinner near Mysuru",
   "area": "Mysuru",
-  "note": "Stretch and swap drivers before the busy Bengaluru road.",
+  "note": "Eat, swap drivers and rest before the last stretch.",
   "tags": [
-   "tea",
+   "food",
    "quick"
   ],
   "day": 2,
-  "time": "17:00",
+  "time": "20:45",
   "order": 1798118838480,
   "status": "todo",
   "by": "owner",
   "t": null,
   "at": 1798118838480
+ },
+ "spots/seed-z-ooty-lunch": {
+  "name": "Lunch in Ooty",
+  "area": "Ooty",
+  "note": "No place chosen. Expect a wait in the Christmas holidays; keep it to 45 minutes.",
+  "tags": [
+   "food"
+  ],
+  "day": 2,
+  "time": "13:15",
+  "order": 1798120495307,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798120495307
  }
 }

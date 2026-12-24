@@ -3,7 +3,7 @@
 const Estimate=(()=>{
 const root=document.getElementById('trip-estimate'),C=ExpenseCore,owner=()=>Store.me().owner,SC=['lean','likely','generous'],SN={lean:'Lean',likely:'Likely',generous:'Generous'},P=5;
 const D={ // [lean, likely, generous]
- km:[890,930,1000],mileage:[16,13,10.5],petrol:[108,111,114],rent:[1800,3000,4000],days:[3,3,4],tolls:[1000,1500,2000],
+ km:[920,960,1060],mileage:[16,13,10.5],petrol:[108,111,114],rent:[1800,3000,4000],days:[3,3,4],tolls:[1000,1500,2000],
  stay:[3500,5000,7000],food:[600,900,1300],entry:[1000,2000,3500],parking:[400,700,1000],buf:[5,10,15]};
 const L={km:['Total km','km'],mileage:['Mileage, loaded car','km/l'],petrol:['Petrol','₹/litre'],rent:['Car rental','₹/day'],days:['Rental days','days'],tolls:['Tolls, whole round trip','₹'],stay:['Livora, per night, 5 people (2 nights)','₹'],food:['Food per person per day (3 days)','₹'],entry:['Entry fees and boating, 5 people','₹'],parking:['Parking and small extras','₹'],buf:['Buffer','%']};
 // Overrides are stored as an array of [key, scenario, value] because the database replaces arrays whole (objects would merge and could not be reset).
@@ -14,7 +14,7 @@ function calc(i){const v=k=>val(k,i),fuel=v('km')/Math.max(v('mileage'),.1)*v('p
   return {rows:[['Fuel',fuel],['Car rental',rental],['Tolls',v('tolls')],['Stays, 2 nights',stays],['Food and tea',food],['Entry fees and boating',v('entry')],['Parking and extras',v('parking')],['Buffer',buf]],total:sub+buf,sub,buf,fuel,rental,stays,food}}
 let scn=1;
 // How each category lands on each day. Weights come from the route in this app: km per day (Friday about 415 including the descent to Mettupalayam, Saturday about 190, Sunday about 340 home), tolls on the outbound and return days, one night's rooms on the day you sleep there, and sightseeing weights from the planned stops.
-const KM=[390,140,390],WE=[1,3,0],WP=[1,2,.5],sum=a=>a.reduce((x,y)=>x+y,0);
+const KM=[390,140,430],WE=[1,3,0],WP=[1,2,.5],sum=a=>a.reduce((x,y)=>x+y,0);
 function dayCosts(i){const v=k=>val(k,i),c=calc(i),stay=[v('stay'),v('stay'),0],out=[];
   for(let d=0;d<3;d++){const fuel=c.fuel*KM[d]/sum(KM),rental=c.rental/3,tolls=v('tolls')*[.5,0,.5][d],stayD=stay[d],food=v('food')*P,stops=v('entry')*WE[d]/sum(WE)+v('parking')*WP[d]/sum(WP),sub=fuel+rental+tolls+stayD+food+stops,buf=sub*v('buf')/100;out.push({fuel,rental,tolls,stay:stayD,food,stops,buf,total:sub+buf})}
   return out}

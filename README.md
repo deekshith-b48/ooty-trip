@@ -54,7 +54,7 @@ What you owe or are owed, and everyone's picture and name.
 Total spent, biggest category, busiest spending day, group favourite place, checklist progress, moments posted, and who paid how much.
 
 ### 11. Stay and drive
-Two nights at Livora, Mettupalayam; about 930 km (estimate); rental car to be decided; group budget and share per person.
+Two nights at Livora, Mettupalayam; about 960 km (estimate); rental car to be decided; group budget and share per person.
 
 ### 12. See it before you go
 Travel videos to preview the hill towns.

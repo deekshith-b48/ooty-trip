@@ -14,7 +14,7 @@ const TOWNS={Bengaluru:[13.033,77.533],Krishnagiri:[12.519,78.214],Salem:[11.664
 // Where the plan puts the group, and when.
 const STOPS=[[0,'03:00','Bengaluru','Leave Peenya'],[0,'05:00','Krishnagiri','Tea'],[0,'07:00','Salem','Breakfast'],[0,'11:00','Mettupalayam','Arrive'],[0,'15:30','Coimbatore','Adiyogi'],
   [1,'06:00','Mettupalayam','Drive up'],[1,'09:15','Ooty','Doddabetta'],[1,'13:00','Ooty','Lunch'],[1,'15:00','Coonoor','Sim’s Park'],[1,'19:00','Mettupalayam','Evening'],
-  [2,'06:00','Mettupalayam','Leave'],[2,'07:30','Coonoor','Breakfast'],[2,'10:30','Ooty','Pykara'],[2,'12:30','Gudalur','Lunch'],[2,'14:15','Bandipur','Forest road'],[2,'17:00','Mysuru','Break'],[2,'21:00','Bengaluru','Home']];
+  [2,'07:00','Mettupalayam','Leave'],[2,'08:30','Coonoor','Breakfast'],[2,'11:15','Ooty','Pykara'],[2,'16:00','Ooty','Leave Ooty'],[2,'18:30','Bandipur','Forest road'],[2,'20:45','Mysuru','Dinner'],[2,'23:00','Bengaluru','Near home']];
 const wxUrl=()=>{const at=i=>Object.values(TOWNS).map(p=>p[i]).join(',');return 'https://api.open-meteo.com/v1/forecast?latitude='+at(0)+'&longitude='+at(1)+'&hourly=temperature_2m,precipitation_probability,weather_code,visibility&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata&start_date='+WXDATES[0]+'&end_date='+WXDATES[2]};
 /* Open-Meteo's reply for those towns, in the same order. Throws rather than show a made-up number. */
 function forecast(list,now=new Date()){
