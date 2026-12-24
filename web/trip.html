@@ -1,3 +1,14 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Winter Escape to Ooty</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#101512;color:#f1ead9;font:16px/1.55 system-ui,sans-serif}main{max-width:420px;padding:24px}h1{font:600 26px Georgia,serif;margin:0 0 10px}p{color:#9fada2}a{color:#a9d3a2}</style></head>
-<body><main><h1>Open your invite link first</h1><p>This phone has not joined the trip, or its seat was removed. Use the link the planner sent you, then come back here.</p><p><a href="/">I am the planner</a></p></main></body></html>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#101512;color:#f1ead9;font:16px/1.55 system-ui,sans-serif}main{max-width:420px;padding:24px}h1{font:600 26px Georgia,serif;margin:0 0 10px}p{color:#9fada2}a{color:#a9d3a2}label{display:block;margin:18px 0 6px}input,button{box-sizing:border-box;width:100%;min-height:48px;font:inherit;border-radius:10px;padding:10px 14px}input{background:#182019;color:#f1ead9;border:1px solid #3a4a3d}button{margin-top:10px;border:0;background:#a9d3a2;color:#101512;font-weight:600}#err{color:#f0b4a0;min-height:1.55em;margin:8px 0}</style></head>
+<body><main><h1>Open the trip plan</h1><p>Already joined? Enter the WhatsApp number you joined with. You only do this once on this phone.</p>
+<form id="enter"><label for="phone">WhatsApp number</label><input id="phone" type="tel" autocomplete="tel" placeholder="98765 43210" required><button>See the trip</button><p id="err" role="alert"></p></form>
+<p>Not joined yet? Open the invite link the planner sent you.</p><p><a href="/">I am the planner</a></p></main>
+<script>
+document.getElementById('enter').onsubmit=async e=>{
+  e.preventDefault();const err=document.getElementById('err'),btn=e.target.querySelector('button');err.textContent='';btn.disabled=true;
+  try{const r=await fetch('/api/enter',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({phone:document.getElementById('phone').value})});
+    if(r.ok){location.reload();return}err.textContent=(await r.json()).error}
+  catch{err.textContent='No connection. Try again.'}
+  btn.disabled=false;
+};
+</script></body></html>

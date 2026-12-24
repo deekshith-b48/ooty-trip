@@ -1,7 +1,7 @@
 /* Plan tab header: one card per day with warnings, driver, that day's actual spend and moments. Warnings repeat facts already stated in this app's own itinerary notes. */
 const Itinerary=(()=>{
-const root=document.getElementById('plan-extra'),WARN=['Holiday traffic likely'],FORE='Forest road opens at 06:00',FOG='Fog may hide viewpoints',
-CHIPS=[['Start about 03:00: swap drivers every 2 h',FORE,'Descend the ghat before dark',WARN[0]],[FOG,'Skip viewpoints if foggy'],['Long drive: leave by about 11:00',WARN[0]]];
+const root=document.getElementById('plan-extra'),WARN=['Holiday traffic likely'],FOG='Fog may hide viewpoints',
+CHIPS=[['Start about 05:00: swap drivers every 2 h','No e-pass needed',WARN[0]],['Carry the e-pass QR',FOG,'Descend the ghat before dark'],['Long drive: leave by about 11:00',WARN[0]]];
 const dateOf=i=>new Date(Date.UTC(2026,11,25+i)).toISOString().slice(0,10),istToday=()=>new Date(Date.now()+19800000).toISOString().slice(0,10);
 function render(){let spend={};try{for(const e of Ledger.db.entries)if(e.kind==='expense'||e.kind==='refund')spend[e.date]=(spend[e.date]||0)+(e.kind==='refund'?-e.amount:e.amount)}catch{}
   const today=istToday(),posts=Board.posts();

@@ -17,6 +17,7 @@ function authed(headers,env){const m=/(?:^|;\s*)__Host-s=(\d+)\.([\w-]+)/.exec(h
 // A friend's session is tied to their card and to the invite link: freeing the seat or changing the link ends it.
 const signFriend=(exp,id,env)=>crypto.createHmac('sha256',env.SESSION_SECRET).update('friend|'+exp+'|'+id+'|'+env.JOIN_TOKEN).digest('base64url');
 function friendId(headers,env){const m=/(?:^|;\s*)__Host-f=(\d+)\.([\w-]+)\.([\w-]+)/.exec(headers.cookie||'');return m&&+m[1]>Date.now()&&eq(m[3],signFriend(m[1],m[2],env))?m[2]:null}
+function friendCookie(id,env){const exp=String(Date.now()+FRIEND_DAYS*864e5);return {'set-cookie':`__Host-f=${exp}.${id}.${signFriend(exp,id,env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${FRIEND_DAYS*86400}`}}
 const stayOf=env=>String(env.STAY_ADDRESS||'Livora, Mettupalayam').replace(/[^\w ,.\-\/]/g,'').trim();
 function appPage(env,cfg){
   appHtml=appHtml||assemble({web:true});
@@ -123,8 +124,17 @@ async function handle({method,path:p,headers,body},env,store){
     if(!eq(b.k||'',env.JOIN_TOKEN))return json(403,{error:'This invite link is not valid. Ask the planner for a new one.'});
     let result=null;await trip(store,env,db=>{result=friend(db,b);return typeof result!=='string'});
     if(typeof result==='string')return json(400,{error:result});
-    const exp=String(Date.now()+FRIEND_DAYS*864e5);
-    return json(200,{ok:true},{'set-cookie':`__Host-f=${exp}.${result.id}.${signFriend(exp,result.id,env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${FRIEND_DAYS*86400}`});
+    return json(200,{ok:true},friendCookie(result.id,env));
+  }
+  // A friend who already joined gets back in with their number alone, on any phone or browser.
+  if(p==='/api/enter'){
+    // Its own counter, so a friend's typos never lock the planner out.
+    const {out}=await update(store,env,'enter.enc',()=>({fails:0,until:0}),a=>{const now=Date.now();if(a.until>now)return false;a.fails++;a.until=a.fails>=10?now+Math.min(2**(a.fails-10),15)*60000:0;return true});
+    if(!out)return json(429,{error:'Too many tries. Wait a few minutes.'});
+    const phone=whatsapp(b.phone),card=phone&&Object.entries((await trip(store,env)).obj.docs).find(([k,c])=>k.startsWith('claims/friend-')&&c.phone===phone);
+    if(!card)return json(401,{error:'That number has not joined. Use the number you joined with, or open your invite link.'});
+    await update(store,env,'enter.enc',()=>({fails:0,until:0}),a=>{a.fails=0;a.until=0});
+    return json(200,{ok:true},friendCookie(card[0].slice('claims/'.length),env));
   }
   if(p==='/api/suggest'){
     const id=friendId(headers,env);if(!id)return json(401,{error:'signed_out'});

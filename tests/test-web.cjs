@@ -71,12 +71,19 @@ const PHOTO='data:image/jpeg;base64,AAAA',join=(name,phone,extra={})=>call('POST
   // no session, a forged one, or a removed card sees nothing
   assert.equal((await call('GET','/api/shared')).status,401);
   assert.equal((await call('GET','/api/shared',undefined,friendCookie.slice(0,-2)+'zz')).status,401);
-  const page=await call('GET','/trip');assert(page.body.includes('Open your invite link first')&&!page.body.includes('Secret Lane'));
+  // a joined friend gets back in with their number alone
+  const enter=phone=>call('POST','/api/enter',{phone});
+  const back=await enter('98765 43210');assert.equal(back.status,200);
+  assert.equal((await call('GET','/api/shared',undefined,back.headers['set-cookie'].split(';')[0])).status,200);
+  for(const bad of ['9000000000','123',''])assert.equal((await enter(bad)).status,401,'unregistered number '+bad);
+  const page=await call('GET','/trip');assert(page.body.includes('Open the trip plan')&&!page.body.includes('Secret Lane'));
   assert.equal((await call('GET','/api/shared',undefined,cookie)).status,200,'planner can preview');
   const card=Object.keys(after).find(k=>k.startsWith('claims/')&&after[k].name==='Asha R');
   await call('POST','/api/db',{type:'delete',path:card},cookie);
   assert.equal((await call('GET','/api/shared',undefined,friendCookie)).status,401,'freeing the seat ends access');
-  assert((await call('GET','/trip',undefined,friendCookie)).body.includes('Open your invite link first'));
+  assert.equal((await enter('9876543210')).status,401,'a freed seat cannot sign back in');
+  let tries;for(let i=0;i<12;i++)tries=await enter('9000000000');assert.equal(tries.status,429,'number guessing is limited');
+  assert((await call('GET','/trip',undefined,friendCookie)).body.includes('Open the trip plan'));
   assert.equal((await want('Late idea')).status,401);
   // guessing is slowed down
   let last;for(let i=0;i<7;i++)last=await call('POST','/api/login',{pass:'no'});assert.equal(last.status,429);

@@ -2,10 +2,10 @@
    Altitudes are approximate town heights; the horizontal axis is not to scale. */
 const Journey=(()=>{
 const view=document.getElementById('view-plan'),root=document.getElementById('journey'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const CH=[['The climb','A dark highway, the forest after it opens, and lunch in the cool of Ooty.'],['The tea hills','Viewpoints while the air is clear, then tea, gardens and the steam engine.'],['The long way home','A slow breakfast, then the plains road through Salem back to Peenya.']];
+const CH=[['The way round','The plains road through Salem, a stop at Adiyogi, and an early night.'],['The hill day','Up early for Doddabetta, then tea, gardens and down through Coonoor.'],['The long way home','A slow breakfast, then the plains road through Salem back to Peenya.']];
 /* per day: [x, metres, place, time] */
-const LEG=[[[45,920,'Peenya','03:00'],[135,770,'Mysuru','06:30'],[235,1070,'Gudalur','11:00'],[335,2240,'Ooty','13:00'],[440,330,'Mettupalayam','evening']],
-[[440,330],[575,1850,'Coonoor','13:15'],[695,330,'Mettupalayam','by 17:00']],
+const LEG=[[[45,920,'Peenya','05:00'],[190,280,'Salem','09:45'],[300,410,'Coimbatore','12:30'],[440,330,'Mettupalayam','17:00']],
+[[440,330],[540,2240,'Ooty','09:15'],[630,1850,'Coonoor','15:00'],[695,330,'Mettupalayam','by 18:00']],
 [[695,330],[825,280,'Salem','14:00'],[950,920,'Peenya','19:30–21:00']]];
 const y=m=>250-m/2400*180;
 const curve=P=>P.slice(1).reduce((d,[x,m],i)=>{const [a,b]=P[i],h=(a+x)/2;return d+` C${h} ${y(b)} ${h} ${y(m)} ${x} ${y(m)}`},`M${P[0][0]} ${y(P[0][1])}`);

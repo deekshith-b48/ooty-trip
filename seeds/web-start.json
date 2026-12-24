@@ -3,9 +3,9 @@
   "area": "Coonoor",
   "at": 1797875941502,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Bedford area chai",
-  "note": "Also in the Places library. An easy chai before the drive back down; leave Coonoor by about 15:30.",
+  "note": "Also in the Places library. An easy chai before the drive back down; leave Coonoor by about 16:15.",
   "order": 1797875941502,
   "status": "todo",
   "t": null,
@@ -14,7 +14,7 @@
    "rest",
    "tea"
   ],
-  "time": "15:00"
+  "time": null
  },
  "spots/charing": {
   "area": "Ooty",
@@ -22,7 +22,7 @@
   "by": "owner",
   "day": null,
   "name": "Charing Cross",
-  "note": "Also in the Places library. Only if you arrive early in Ooty on Friday; you need to head down the ghat by about 15:45. Reel idea: woollens, eucalyptus oil and spices.",
+  "note": "Also in the Places library. Only if there is time in Ooty on Saturday. Reel idea: woollens, eucalyptus oil and spices.",
   "order": 1797875941483,
   "status": "todo",
   "t": null,
@@ -36,7 +36,7 @@
   "area": "Coonoor",
   "at": 1797875941476,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Dolphin’s Nose",
   "note": "Also in the Places library. Go first while the air is clear. Edge viewpoint; keep to marked areas.",
   "order": 1797875941476,
@@ -47,15 +47,15 @@
    "scenic",
    "photo"
   ],
-  "time": "08:15"
+  "time": null
  },
  "spots/garden": {
   "area": "Ooty",
   "at": 1797875941482,
   "by": "owner",
-  "day": null,
+  "day": 1,
   "name": "Government Botanical Garden",
-  "note": "Also in the Places library. The fog backup for Doddabetta on Friday if you reach Ooty with time. Otherwise it needs an Ooty trip of its own.",
+  "note": "Also in the Places library. Also the fog backup for Doddabetta: come here first if the peak is clouded.",
   "order": 1797875941482,
   "status": "todo",
   "t": null,
@@ -63,7 +63,7 @@
    "must",
    "scenic"
   ],
-  "time": null
+  "time": "11:30"
  },
  "spots/hopscotch": {
   "area": "Figure of 8 Road, Coonoor",
@@ -86,20 +86,20 @@
   "by": "owner",
   "day": 1,
   "name": "Sri Lakshmi Cafe",
-  "note": "Also in the Places library. Lunch if open; it is better known for breakfast, so Hopscotch is the alternative.",
+  "note": "Breakfast on the way up, which it is better known for. Check it is open.",
   "order": 1797875941501,
   "status": "todo",
   "t": null,
   "tags": [
    "food"
   ],
-  "time": "13:15"
+  "time": "07:30"
  },
  "spots/lambs": {
   "area": "Coonoor",
   "at": 1797875941477,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Lamb’s Rock",
   "note": "Also in the Places library. Viewpoint circuit with Dolphin’s Nose; skip if foggy.",
   "order": 1797875941477,
@@ -109,15 +109,15 @@
    "view",
    "scenic"
   ],
-  "time": "09:15"
+  "time": null
  },
  "spots/nahar": {
   "area": "Ooty",
   "at": 1797875941498,
   "by": "owner",
-  "day": 0,
+  "day": 1,
   "name": "Nahar’s Chandan Vegetarian Restaurant",
-  "note": "Also in the Places library. A sit-down lunch after the long drive; expect a wait on Christmas Day.",
+  "note": "Also in the Places library. A sit-down lunch in Ooty; expect a wait in the Christmas holidays.",
   "order": 1797875941498,
   "status": "todo",
   "t": null,
@@ -131,7 +131,7 @@
   "at": 1797875941486,
   "by": "owner",
   "day": null,
-  "name": "9th Mile shooting spot",
+  "name": "9th Mile shooting spot (Wenlock Downs)",
   "note": "Known for wide mountain views in the bockaastays reel. Part of the Pykara day; needs an Ooty night.",
   "order": 1797875941486,
   "status": "todo",
@@ -146,7 +146,7 @@
   "area": "Ooty",
   "at": 1797875941508,
   "by": "owner",
-  "day": 0,
+  "day": 1,
   "name": "Botanical Garden instead of Doddabetta",
   "note": "Gardens still look good in mist or light drizzle. Verify closing time and ticket price.",
   "order": 1797875941508,
@@ -157,15 +157,15 @@
    "scenic",
    "rest"
   ],
-  "time": "14:15"
+  "time": "09:15"
  },
  "spots/seed-b-fri-leave": {
   "area": "Ooty to Mettupalayam",
   "at": 1797875941509,
   "by": "owner",
-  "day": 0,
-  "name": "Leave Ooty by 15:30 in fog or rain",
-  "note": "Fog and rain slow the Coonoor ghat. Start the descent early so the hairpins are done before dusk, and swap drivers if the day started at 3 a.m.",
+  "day": 1,
+  "name": "Leave Ooty by 14:00 in fog or rain",
+  "note": "Fog and rain slow the Coonoor ghat. Start the descent early so the hairpins are done before dusk, and swap drivers if anyone is drowsy.",
   "order": 1797875941509,
   "plan": "B",
   "status": "todo",
@@ -173,58 +173,58 @@
   "tags": [
    "quick"
   ],
-  "time": "15:30"
+  "time": "14:00"
  },
  "spots/seed-b-sat-early": {
   "area": "Coonoor to Mettupalayam",
   "at": 1797875941512,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Back to Mettupalayam by 15:00",
   "note": "If the weather has not cleared by lunch, head down early and rest before Sunday’s long drive.",
   "order": 1797875941512,
   "plan": "B",
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "quick",
    "rest"
   ],
-  "time": "15:00"
+  "time": null
  },
  "spots/seed-b-sat-sims": {
   "area": "Coonoor",
   "at": 1797875941510,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Sim’s Park earlier, indoors if it pours",
   "note": "Gardens work in mist or light rain. Do this first if the viewpoints are fogged in.",
   "order": 1797875941510,
   "plan": "B",
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "scenic",
    "rest"
   ],
-  "time": "09:30"
+  "time": null
  },
  "spots/seed-b-sat-station": {
   "area": "Coonoor",
   "at": 1797875941511,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Coonoor station and steam engine, earlier",
   "note": "Steam against fog makes good photos. Check the timetable; an engine is not guaranteed.",
   "order": 1797875941511,
   "plan": "B",
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "heritage",
    "photo"
   ],
-  "time": "11:30"
+  "time": null
  },
  "spots/seed-b-sun-break": {
   "area": "Salem area",
@@ -232,7 +232,7 @@
   "by": "owner",
   "day": 2,
   "name": "Extra break in heavy rain",
-  "note": "Do not push through a downpour or when the driver is tired after Friday’s 3 a.m. start. A longer break costs less than a mistake.",
+  "note": "Do not push through a downpour or when the driver is tired after two early starts. A longer break costs less than a mistake.",
   "order": 1797875941515,
   "plan": "B",
   "status": "todo",
@@ -279,7 +279,7 @@
   "area": "Coonoor",
   "at": 1797875941480,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Coonoor station and steam engine",
   "note": "A steam engine at Coonoor station appears in the roamxindia reel. Check the timetable; an engine in the station is not guaranteed. Rides need separate booking and are not handled here.",
   "order": 1797875941480,
@@ -289,15 +289,15 @@
    "heritage",
    "photo"
   ],
-  "time": "14:30"
+  "time": null
  },
  "spots/seed-doddabetta": {
   "area": "Ooty",
   "at": 1797875941474,
   "by": "owner",
-  "day": 0,
+  "day": 1,
   "name": "Doddabetta Peak",
-  "note": "Signboard in the reels reads 2637 m. Go while the cloud is high. If it is fogged in, swap with the Botanical Garden. Seen in roamxindia and bockaastays reels. Verify hours and entry fee. Leave Ooty by about 15:45.",
+  "note": "Signboard in the reels reads 2637 m. Go while the cloud is high. If it is fogged in, swap with the Botanical Garden. Seen in roamxindia and bockaastays reels. Verify hours and entry fee.",
   "order": 1797875941474,
   "status": "todo",
   "t": null,
@@ -305,14 +305,14 @@
    "must",
    "view"
   ],
-  "time": "14:15"
+  "time": "09:15"
  },
  "spots/seed-doddabetta-tea": {
   "area": "Doddabetta Road, Ooty",
   "at": 1797875941475,
   "by": "owner",
-  "day": 0,
-  "name": "Doddabetta tea factory and homemade chocolates",
+  "day": 1,
+  "name": "Doddabetta tea factory, tea museum and chocolates",
   "note": "Optional, only if Doddabetta ran quickly. About 4 km from the peak. Tamil Nadu Tourism lists 10:00–18:00 and Rs 20, with chocolates on sale.",
   "order": 1797875941475,
   "status": "todo",
@@ -321,7 +321,7 @@
    "tea",
    "shop"
   ],
-  "time": "15:10"
+  "time": "10:30"
  },
  "spots/seed-fri-dinner": {
   "area": "Mettupalayam",
@@ -329,7 +329,7 @@
   "by": "owner",
   "day": 0,
   "name": "Early dinner near Livora",
-  "note": "Not chosen yet. Ask the stay for a recent suggestion; keep it early after the 3 a.m. start.",
+  "note": "Not chosen yet. Ask the stay for a recent suggestion; keep it early; Saturday starts before six.",
   "order": 1797875941499,
   "status": "todo",
   "t": null,
@@ -342,39 +342,39 @@
   "area": "Gudalur",
   "at": 1797875941497,
   "by": "owner",
-  "day": 0,
+  "day": null,
   "name": "Chai and dosa at a local eatery",
   "note": "Guides mention small local places serving home-style dosa and chai. No shop verified, so pick a busy, clean one.",
   "order": 1797875941497,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "food",
    "tea"
   ],
-  "time": "11:00"
+  "time": null
  },
  "spots/seed-gundlupet-stop": {
   "area": "Gundlupet",
   "at": 1797875941496,
   "by": "owner",
-  "day": 0,
+  "day": null,
   "name": "Fuel, tea and snacks at Gundlupet",
   "note": "Fill the tank and take a tea break before Bandipur and Mudumalai. Do not stop inside the forest sections.",
   "order": 1797875941496,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "tea",
    "quick"
   ],
-  "time": "07:45"
+  "time": null
  },
  "spots/seed-highfield-tea": {
   "area": "Upper Coonoor",
   "at": 1797875941478,
   "by": "owner",
-  "day": 1,
+  "day": null,
   "name": "Highfield tea factory tour",
   "note": "Free guided tour per Lonely Planet; hours vary by source. Open on Saturday; reportedly closed on Mondays. Indoors, so it also works if the viewpoints are fogged in.",
   "order": 1797875941478,
@@ -384,7 +384,7 @@
    "tea",
    "heritage"
   ],
-  "time": "10:45"
+  "time": null
  },
  "spots/seed-karnataka-garden": {
   "area": "Ooty",
@@ -406,17 +406,17 @@
   "area": "Maddur, Bengaluru–Mysuru highway",
   "at": 1797875941494,
   "by": "owner",
-  "day": 0,
+  "day": null,
   "name": "Tea and rest break near Maddur",
   "note": "A first break about 2.5 hours into the drive. Maddur Tiffany’s is famous for vada and coffee but may not be open at this hour; otherwise use any busy highway stop. Swap drivers here.",
   "order": 1797875941494,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "tea",
    "food"
   ],
-  "time": "05:30"
+  "time": null
  },
  "spots/seed-mtp-station": {
   "area": "Mettupalayam",
@@ -439,16 +439,16 @@
   "area": "Mysuru",
   "at": 1797875941495,
   "by": "owner",
-  "day": 0,
+  "day": null,
   "name": "Mysuru tiffin breakfast",
   "note": "A travel guide lists Gayatri Tiffin Room for South Indian breakfast; hours not verified. Time the stop so you enter the forest road after 06:00.",
   "order": 1797875941495,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "food"
   ],
-  "time": "06:30"
+  "time": null
  },
  "spots/seed-nilgiri-road": {
   "area": "Nilgiris",
@@ -489,7 +489,7 @@
   "by": "owner",
   "day": null,
   "name": "Ooty Lake boating",
-  "note": "bockaastays suggests boating around 3:45 PM. With Friday’s early descent it only fits if Ooty is quick. Confirm the boat house closing time.",
+  "note": "bockaastays suggests boating around 3:45 PM. On Saturday it only fits if the rest of Ooty is quick. Confirm the boat house closing time.",
   "order": 1797875941484,
   "status": "todo",
   "t": null,
@@ -583,7 +583,7 @@
   "at": 1797875941500,
   "by": "owner",
   "day": 1,
-  "name": "Breakfast before the drive up",
+  "name": "Tea and snacks before the drive up",
   "note": "At the stay or a nearby place; check what time the stay serves. Fill a flask for the hills.",
   "order": 1797875941500,
   "status": "todo",
@@ -592,7 +592,7 @@
    "food",
    "tea"
   ],
-  "time": "07:15"
+  "time": "05:45"
  },
  "spots/seed-sat-dinner": {
   "area": "Mettupalayam",
@@ -660,33 +660,33 @@
   "area": "Mudumalai",
   "at": 1797875941473,
   "by": "owner",
-  "day": 0,
+  "day": null,
   "name": "Elephant camp at Theppakadu (verify)",
   "note": "The aanu_gram reel shows elephants being bathed and fed; it looks like this camp but I could not confirm. Check visiting hours and rules first, and skip it if you are behind.",
   "order": 1797875941473,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "wild",
    "quick"
   ],
-  "time": "10:15"
+  "time": null
  },
  "spots/seed-wild-road": {
   "area": "Bandipur to Mudumalai",
   "at": 1797875941472,
   "by": "owner",
-  "day": 0,
+  "day": null,
   "name": "Bandipur–Mudumalai forest road",
   "note": "Elephants and spotted deer seen from the road in the aanu_gram reel. Go only after the road opens at 06:00, stay in the car, never stop for or feed wildlife, and keep to the speed limit.",
   "order": 1797875941472,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "wild",
    "scenic"
   ],
-  "time": "08:15"
+  "time": null
  },
  "spots/sims": {
   "area": "Coonoor",
@@ -702,7 +702,7 @@
    "scenic",
    "rest"
   ],
-  "time": "12:00"
+  "time": "15:00"
  },
  "packing/seed-c0": {
   "assignee": null,
@@ -889,5 +889,276 @@
   "done": false,
   "group": "Cold nights",
   "text": "Caffeine, snacks and a charged phone for the 3 a.m. start; agree who drives first"
+ },
+ "spots/seed-x-catherine": {
+  "name": "Catherine Falls (seen from Dolphin’s Nose)",
+  "area": "Coonoor",
+  "note": "No extra drive: look across the valley from the Dolphin’s Nose platform. Hidden if it is foggy.",
+  "tags": [
+   "view",
+   "scenic"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682712,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682712,
+  "lat": 11.38445,
+  "lon": 76.85518
+ },
+ "spots/seed-x-laws-falls": {
+  "name": "Law’s Falls",
+  "area": "Coonoor–Mettupalayam road",
+  "note": "A roadside waterfall on the way back down, reported 5–7 km from Coonoor and free. Park only where it is safe; do not climb on the rocks.",
+  "tags": [
+   "scenic",
+   "photo",
+   "quick"
+  ],
+  "day": 1,
+  "time": "16:30",
+  "order": 1798096682713,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682713
+ },
+ "spots/seed-x-ketti-view": {
+  "name": "Ketti Valley viewpoint",
+  "area": "Ketti, Ooty–Coonoor road",
+  "note": "A short stop on Saturday’s way down, only if the sky is clear and there is daylight to spare.",
+  "tags": [
+   "view",
+   "quick"
+  ],
+  "day": 1,
+  "time": "14:20",
+  "order": 1798096682714,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682714,
+  "lat": 11.38179,
+  "lon": 76.73761
+ },
+ "spots/seed-x-kallar": {
+  "name": "Kallar (foot of the ghat)",
+  "area": "Kallar, Mettupalayam",
+  "note": "First point on the climb from Mettupalayam and a reported e-pass checkpost. A government fruit garden is here; check opening before stopping.",
+  "tags": [
+   "scenic",
+   "quick"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682715,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682715,
+  "lat": 11.3378,
+  "lon": 76.8825
+ },
+ "spots/seed-x-droog-fort": {
+  "name": "Droog Fort (Pakkasuran Kottai)",
+  "area": "Coonoor",
+  "note": "Needs a trek of a few kilometres through a private tea estate, where permission may be needed. Allow half a day; not for foggy weather.",
+  "tags": [
+   "hidden",
+   "view",
+   "heritage"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682716,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682716,
+  "lat": 11.31668,
+  "lon": 76.83612
+ },
+ "spots/seed-x-lovedale": {
+  "name": "Lovedale railway station",
+  "area": "Lovedale, Ooty",
+  "note": "A small old station on the hill-train line. Some route maps call it “Lovely Land”.",
+  "tags": [
+   "heritage",
+   "photo"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682717,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682717,
+  "lat": 11.38483,
+  "lon": 76.7051
+ },
+ "spots/seed-x-ooty-station": {
+  "name": "Ooty railway station",
+  "area": "Ooty",
+  "note": "The top end of the Nilgiri Mountain Railway, close to the lake.",
+  "tags": [
+   "heritage",
+   "photo",
+   "quick"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682718,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682718,
+  "lat": 11.40518,
+  "lon": 76.69635
+ },
+ "spots/seed-x-govt-museum": {
+  "name": "Government Museum",
+  "area": "Ooty–Coonoor road, Ooty",
+  "note": "An indoor option in rain. Opening days and hours are not checked.",
+  "tags": [
+   "heritage",
+   "quick"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682719,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682719,
+  "lat": 11.41323,
+  "lon": 76.69144
+ },
+ "spots/seed-x-avalanche": {
+  "name": "Avalanche Lake",
+  "area": "Beyond Ooty",
+  "note": "Needs most of a day from Ooty. Private cars stop at the forest checkpost; forest vehicles go on. Commonly listed 09:00–15:00, and it can close without notice.",
+  "tags": [
+   "wild",
+   "scenic",
+   "hidden"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682720,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682720
+ },
+ "spots/seed-x-orange-farm": {
+  "name": "Government orange farm (verify)",
+  "area": "Ooty area",
+  "note": "Listed on a shared route map only. Its location and opening are not confirmed.",
+  "tags": [
+   "quick"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682721,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682721
+ },
+ "spots/seed-x-ketti-activities": {
+  "name": "Ketti shooting sport and horse rides (verify)",
+  "area": "Ketti Valley",
+  "note": "Listed on a shared route map only. No operator, price or location is confirmed.",
+  "tags": [
+   "quick"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682722,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682722
+ },
+ "spots/seed-x-lakshmi-temple": {
+  "name": "Lakshmi Narayana Temple (verify)",
+  "area": "Coonoor",
+  "note": "Listed on a shared route map. Check the location and darshan hours before going.",
+  "tags": [
+   "hidden",
+   "quick"
+  ],
+  "day": null,
+  "time": null,
+  "order": 1798096682723,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798096682723
+ },
+ "spots/seed-y-krishnagiri": {
+  "name": "Breakfast near Krishnagiri",
+  "area": "Krishnagiri highway",
+  "note": "No place chosen. Pick a busy highway restaurant with parking.",
+  "tags": [
+   "food"
+  ],
+  "day": 0,
+  "time": "07:30",
+  "order": 1798097910231,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798097910231
+ },
+ "spots/seed-y-salem": {
+  "name": "Tea break near Salem",
+  "area": "Salem bypass",
+  "note": "Stretch and swap drivers.",
+  "tags": [
+   "tea",
+   "quick"
+  ],
+  "day": 0,
+  "time": "09:45",
+  "order": 1798097910232,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798097910232
+ },
+ "spots/seed-y-cbe-lunch": {
+  "name": "Lunch near Coimbatore",
+  "area": "Coimbatore",
+  "note": "No place chosen. Christmas Day lunch can mean a wait.",
+  "tags": [
+   "food"
+  ],
+  "day": 0,
+  "time": "12:30",
+  "order": 1798097910233,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798097910233
+ },
+ "spots/seed-y-adiyogi": {
+  "name": "Adiyogi statue, Isha Yoga Center",
+  "area": "Velliangiri foothills, Coimbatore",
+  "note": "Outside the Nilgiris, so no e-pass. Expect Christmas crowds; check closing time and footwear rules on the day.",
+  "tags": [
+   "must",
+   "scenic",
+   "photo"
+  ],
+  "day": 0,
+  "time": "14:00",
+  "order": 1798097910234,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798097910234
  }
 }

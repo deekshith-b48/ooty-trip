@@ -1,6 +1,6 @@
 # Winter Escape to Ooty
 
-A private trip planner for five friends: Peenya → Mysuru → Ooty → Coonoor → home, 25–27 December 2026.
+A private trip planner for five friends: Peenya → Salem → Ooty → Coonoor → home, 25–27 December 2026.
 
 **Live:** https://ooty-trip-delta.vercel.app (sign-in required; friends use the invite link the planner sends them)
 
@@ -18,7 +18,7 @@ Everything on the Home page, from top to bottom.
 - **Weather pill:** Ooty temperature range and rain chance, marked live or saved with its time. Tap it to jump to the forecast.
 - **Quick links:** the day's driving route in Google Maps, add the trip to Google Calendar, share the plan on WhatsApp, and the official Nilgiris e-pass portal.
 - **Animated scene:** hills, forest, a car and a walker, with a Pause button. It stays still if the device asks for reduced motion.
-- **Route line:** Peenya → Mysuru → Ooty → Coonoor → home.
+- **Route line:** Peenya → Salem → Ooty → Coonoor → home.
 
 ### 2. Jump bar
 Weather · Up next · Ready check · Balance · Numbers · Stay & drive.
@@ -27,7 +27,7 @@ Weather · Up next · Ready check · Balance · Numbers · Stay & drive.
 Ooty town on a winter morning (Tagooty, CC BY-SA 4.0).
 
 ### 4. Up next
-The next item in the plan, how long until it starts, the one after it, and **Open this day**. It begins with the 03:00 start from Peenya on Friday.
+The next item in the plan, how long until it starts, the one after it, and **Open this day**. It begins with the 05:00 start from Peenya on Friday.
 
 ### 5. Weather: "What the sky may do"
 - Warnings for fog, heavy rain or storms at the times you will be on the road or outside.
@@ -54,7 +54,7 @@ What you owe or are owed, and everyone's picture and name.
 Total spent, biggest category, busiest spending day, group favourite place, checklist progress, moments posted, and who paid how much.
 
 ### 11. Stay and drive
-Two nights at Livora, Mettupalayam; about 940 km (estimate); rental car to be decided; group budget and share per person.
+Two nights at Livora, Mettupalayam; about 1,000 km (estimate); rental car to be decided; group budget and share per person.
 
 ### 12. See it before you go
 Travel videos to preview the hill towns.
@@ -76,7 +76,7 @@ Travel videos to preview the hill towns.
 - **Sign-in:** one passphrase, checked on the server. Only a salted scrypt hash is stored. Wrong guesses are slowed down.
 - **Session:** signed, HTTP-only, secure cookie for 14 days. Changing the passphrase signs every device out.
 - **Encryption:** all saved data, including friends' photos and numbers, is encrypted with AES-256-GCM before it is written to a private Vercel Blob store. Connections use HTTPS. This is encryption at rest, not end-to-end: the server holds the key.
-- **Friends:** the invite link adds a card and keeps that phone signed in to the read-only copy for 30 days. They see the day plan, places, weather, packing, crew names and photos, the stay address, their own share and who pays whom. They do not get WhatsApp numbers, budget, history, notes or any editing. The one thing they can send is a request for a place (five waiting per friend). Four seats at most. Anyone who has the link can take a free seat, or update a card if they also know its number, so send it only to your friends. Freeing a seat ends that phone's access.
+- **Friends:** the invite link adds a card and keeps that phone signed in to the read-only copy for 30 days. They see the day plan, places, weather, packing, crew names and photos, the stay address, their own share and who pays whom. They do not get WhatsApp numbers, budget, history, notes or any editing. The one thing they can send is a request for a place (five waiting per friend). Four seats at most. A friend who has already joined can get back in at `/trip` by typing their number, so anyone who knows the address and a joined friend's number can read what that friend sees. Anyone who has the invite link can take a free seat, or update a card if they also know its number, so send it only to your friends. Freeing a seat ends that phone's access.
 - **This repository is public.** It holds no friend data, no secrets and no street address. It does show the trip dates and start time.
 
 ## Put it online (Vercel)

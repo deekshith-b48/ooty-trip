@@ -6,6 +6,6 @@ for(const [i,day] of days.entries()){const m=moments(day[3]);assert(m.length>=4,
 console.log('PASS journey moments',days.map(x=>moments(x[3]).length).join('/'));
 const moments_=moments;{const upcoming=eval('(()=>{const moments=moments_;return '+d('journey.js').match(/const upcoming=(\(days,dates,now\)=>[^\n]*);/)[1]+'})()');
 const D=['2026-12-25','2026-12-26','2026-12-27'],at=s=>+new Date(s+'+05:30');
-assert.equal(upcoming(days,D,at('2026-12-23T12:00:00'))[0].time,'03:00');
-const n=upcoming(days,D,at('2026-12-26T08:00:00'))[0];assert.equal(n.day,1);assert.equal(n.time,'08:15');
+assert.equal(upcoming(days,D,at('2026-12-23T12:00:00'))[0].time,'05:00');
+const n=upcoming(days,D,at('2026-12-26T08:00:00'))[0];assert.equal(n.day,1);assert.equal(n.time,'09:15');
 assert.equal(upcoming(days,D,at('2026-12-28T00:00:00')).length,0);console.log('PASS up next')}
