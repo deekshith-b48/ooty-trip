@@ -1,6 +1,6 @@
 # Winter Escape to Ooty
 
-A private trip planner for five friends: Peenya → Salem → Ooty → Coonoor → home, 25–27 December 2026.
+A private trip planner for five friends: Peenya → Salem → Ooty → Bandipur → home, 25–27 December 2026.
 
 **Live:** https://ooty-trip-delta.vercel.app (sign-in required; friends use the invite link the planner sends them)
 
@@ -18,7 +18,7 @@ Everything on the Home page, from top to bottom.
 - **Weather pill:** Ooty temperature range and rain chance, marked live or saved with its time. Tap it to jump to the forecast.
 - **Quick links:** the day's driving route in Google Maps, add the trip to Google Calendar, share the plan on WhatsApp, and the official Nilgiris e-pass portal.
 - **Animated scene:** hills, forest, a car and a walker, with a Pause button. It stays still if the device asks for reduced motion.
-- **Route line:** Peenya → Salem → Ooty → Coonoor → home.
+- **Route line:** Peenya → Salem → Ooty → Bandipur → home.
 
 ### 2. Jump bar
 Weather · Up next · Ready check · Balance · Numbers · Stay & drive.
@@ -27,7 +27,7 @@ Weather · Up next · Ready check · Balance · Numbers · Stay & drive.
 Ooty town on a winter morning (Tagooty, CC BY-SA 4.0).
 
 ### 4. Up next
-The next item in the plan, how long until it starts, the one after it, and **Open this day**. It begins with the 05:00 start from Peenya on Friday.
+The next item in the plan, how long until it starts, the one after it, and **Open this day**. It begins with the 03:00 start from Peenya on Friday.
 
 ### 5. Weather: "What the sky may do"
 - Warnings for fog, heavy rain or storms at the times you will be on the road or outside.
@@ -54,7 +54,7 @@ What you owe or are owed, and everyone's picture and name.
 Total spent, biggest category, busiest spending day, group favourite place, checklist progress, moments posted, and who paid how much.
 
 ### 11. Stay and drive
-Two nights at Livora, Mettupalayam; about 1,000 km (estimate); rental car to be decided; group budget and share per person.
+Two nights at Livora, Mettupalayam; about 930 km (estimate); rental car to be decided; group budget and share per person.
 
 ### 12. See it before you go
 Travel videos to preview the hill towns.

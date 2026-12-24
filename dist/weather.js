@@ -10,11 +10,11 @@ function readLive(text,sources){const j=JSON.parse(String(text).slice(String(tex
     sources:(Array.isArray(sources)?sources:[]).filter(x=>String(x?.url).startsWith('https://')).slice(0,5).map(x=>({url:x.url,title:s(x.title||x.url)}))}}
 /* The same code serves the live load and tools/get-weather.cjs, which refreshes the saved copy. */
 const WXDATES=['2026-12-25','2026-12-26','2026-12-27'];
-const TOWNS={Bengaluru:[13.033,77.533],Krishnagiri:[12.519,78.214],Coimbatore:[11.017,76.956],Ooty:[11.413,76.703],Coonoor:[11.346,76.797],Mettupalayam:[11.306,76.936],Salem:[11.664,78.146]};
+const TOWNS={Bengaluru:[13.033,77.533],Krishnagiri:[12.519,78.214],Salem:[11.664,78.146],Coimbatore:[11.017,76.956],Mettupalayam:[11.306,76.936],Coonoor:[11.346,76.797],Ooty:[11.413,76.703],Gudalur:[11.499,76.492],Bandipur:[11.668,76.632],Mysuru:[12.304,76.653]};
 // Where the plan puts the group, and when.
-const STOPS=[[0,'05:00','Bengaluru','Leave Peenya'],[0,'07:30','Krishnagiri','Breakfast'],[0,'09:45','Salem','Tea'],[0,'14:00','Coimbatore','Adiyogi'],[0,'17:00','Mettupalayam','Check in'],
+const STOPS=[[0,'03:00','Bengaluru','Leave Peenya'],[0,'05:00','Krishnagiri','Tea'],[0,'07:00','Salem','Breakfast'],[0,'11:00','Mettupalayam','Arrive'],[0,'15:30','Coimbatore','Adiyogi'],
   [1,'06:00','Mettupalayam','Drive up'],[1,'09:15','Ooty','Doddabetta'],[1,'13:00','Ooty','Lunch'],[1,'15:00','Coonoor','Sim’s Park'],[1,'19:00','Mettupalayam','Evening'],
-  [2,'07:30','Mettupalayam','Breakfast'],[2,'11:00','Mettupalayam','Leave'],[2,'14:00','Salem','Lunch'],[2,'17:30','Bengaluru','Near Hosur'],[2,'20:00','Bengaluru','Home']];
+  [2,'06:00','Mettupalayam','Leave'],[2,'07:30','Coonoor','Breakfast'],[2,'10:30','Ooty','Pykara'],[2,'12:30','Gudalur','Lunch'],[2,'14:15','Bandipur','Forest road'],[2,'17:00','Mysuru','Break'],[2,'21:00','Bengaluru','Home']];
 const wxUrl=()=>{const at=i=>Object.values(TOWNS).map(p=>p[i]).join(',');return 'https://api.open-meteo.com/v1/forecast?latitude='+at(0)+'&longitude='+at(1)+'&hourly=temperature_2m,precipitation_probability,weather_code,visibility&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata&start_date='+WXDATES[0]+'&end_date='+WXDATES[2]};
 /* Open-Meteo's reply for those towns, in the same order. Throws rather than show a made-up number. */
 function forecast(list,now=new Date()){
@@ -65,7 +65,7 @@ async function refresh(){
 async function check(){
   if(busy)return;busy=true;note='This can take up to a minute.';render();
   try{const sample=await claude.use('sample');
-    const r=await sample('Search the web for the current weather and the forecast for Ooty, Coonoor, Mettupalayam, Coimbatore, Salem and Bengaluru in India for 25 to 27 December 2026, and any current heavy-rain, landslide or ghat-road warnings for the Nilgiris. Today is '+new Date(Date.now()+19800000).toISOString().slice(0,10)+'. Reply with only JSON: {"summary":"one sentence","places":[{"name":"Ooty","now":"temperature and sky now","trip":"short outlook for 25-27 Dec"}],"warnings":["..."]}. Write "unknown" when the sources do not say; never guess.',{webSearch:true,cache:false});
+    const r=await sample('Search the web for the current weather and the forecast for Ooty, Coonoor, Mettupalayam, Coimbatore, Salem, Gudalur, Mysuru and Bengaluru in India for 25 to 27 December 2026, and any current heavy-rain, landslide or ghat-road warnings for the Nilgiris. Today is '+new Date(Date.now()+19800000).toISOString().slice(0,10)+'. Reply with only JSON: {"summary":"one sentence","places":[{"name":"Ooty","now":"temperature and sky now","trip":"short outlook for 25-27 Dec"}],"warnings":["..."]}. Write "unknown" when the sources do not say; never guess.',{webSearch:true,cache:false});
     live=readLive(r.text,r.sources);note=live.sources.length?'':'The search returned no sources, so treat this with care.'}
   catch(e){note=e.code==='not_granted'?'Live check is turned off for this page.':e.code==='rate_limited'?'Too many checks just now. Try again in a few minutes.':'The live check did not work. Use the IMD or Google links.'}
   finally{busy=false;render()}

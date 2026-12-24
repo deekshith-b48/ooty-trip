@@ -130,9 +130,9 @@
   "area": "Ooty",
   "at": 1797875941486,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "9th Mile shooting spot (Wenlock Downs)",
-  "note": "Known for wide mountain views in the bockaastays reel. Part of the Pykara day; needs an Ooty night.",
+  "note": "Wide mountain views right on the Ooty–Gudalur road. A quick photo stop.",
   "order": 1797875941486,
   "status": "todo",
   "t": null,
@@ -140,7 +140,7 @@
    "view",
    "photo"
   ],
-  "time": null
+  "time": "10:00"
  },
  "spots/seed-b-fri-garden": {
   "area": "Ooty",
@@ -232,7 +232,7 @@
   "by": "owner",
   "day": 2,
   "name": "Extra break in heavy rain",
-  "note": "Do not push through a downpour or when the driver is tired after two early starts. A longer break costs less than a mistake.",
+  "note": "Do not push through a downpour or when the driver is tired after three early starts. A longer break costs less than a mistake.",
   "order": 1797875941515,
   "plan": "B",
   "status": "todo",
@@ -249,7 +249,7 @@
   "by": "owner",
   "day": 2,
   "name": "Check forecast and traffic before leaving",
-  "note": "Look at the forecast, Google Maps traffic on the Salem and Krishnagiri road, and any road alert. Fill fuel on Saturday evening so Sunday has no early rush.",
+  "note": "Look at the forecast, Google Maps traffic on the Ooty and Mysuru roads, and any road or forest alert. Check the e-pass for the 27th. Fill fuel on Saturday evening.",
   "order": 1797875941513,
   "plan": "B",
   "status": "todo",
@@ -257,15 +257,15 @@
   "tags": [
    "quick"
   ],
-  "time": "06:30"
+  "time": "05:30"
  },
  "spots/seed-b-sun-latest": {
   "area": "Mettupalayam",
   "at": 1797875941514,
   "by": "owner",
   "day": 2,
-  "name": "Latest comfortable departure",
-  "note": "Estimate only: about 7–8 hours to Peenya with breaks, so a 13:00 start lands around 21:00. Confirm drive times on Maps; leave earlier in heavy rain.",
+  "name": "Running late? Skip the Pykara stops",
+  "note": "Drive from Ooty straight to Gudalur. Cross Mudumalai and Bandipur well before dark; night limits of about 9 pm–6 am are reported.",
   "order": 1797875941514,
   "plan": "B",
   "status": "todo",
@@ -273,7 +273,7 @@
   "tags": [
    "quick"
   ],
-  "time": "13:00"
+  "time": "10:00"
  },
  "spots/seed-coonoor-station": {
   "area": "Coonoor",
@@ -336,39 +336,39 @@
   "tags": [
    "food"
   ],
-  "time": "19:00"
+  "time": "19:30"
  },
  "spots/seed-gudalur-lunch": {
   "area": "Gudalur",
   "at": 1797875941497,
   "by": "owner",
-  "day": null,
-  "name": "Chai and dosa at a local eatery",
+  "day": 2,
+  "name": "Lunch at Gudalur",
   "note": "Guides mention small local places serving home-style dosa and chai. No shop verified, so pick a busy, clean one.",
   "order": 1797875941497,
-  "status": "skip",
+  "status": "todo",
   "t": null,
   "tags": [
    "food",
    "tea"
   ],
-  "time": null
+  "time": "12:30"
  },
  "spots/seed-gundlupet-stop": {
   "area": "Gundlupet",
   "at": 1797875941496,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "Fuel, tea and snacks at Gundlupet",
-  "note": "Fill the tank and take a tea break before Bandipur and Mudumalai. Do not stop inside the forest sections.",
+  "note": "Fill fuel and take a tea break after the forest. Do not stop inside the forest sections.",
   "order": 1797875941496,
-  "status": "skip",
+  "status": "todo",
   "t": null,
   "tags": [
    "tea",
    "quick"
   ],
-  "time": null
+  "time": "15:30"
  },
  "spots/seed-highfield-tea": {
   "area": "Upper Coonoor",
@@ -422,18 +422,18 @@
   "area": "Mettupalayam",
   "at": 1797875941481,
   "by": "owner",
-  "day": 2,
+  "day": null,
   "name": "Mettupalayam station (start of the hill train)",
   "note": "Optional Sunday morning stroll before checkout; the Nilgiri Mountain Railway starts here. Check the train timetable; nothing is booked from this app.",
   "order": 1797875941481,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "heritage",
    "photo",
    "quick"
   ],
-  "time": "08:15"
+  "time": null
  },
  "spots/seed-mysuru-breakfast": {
   "area": "Mysuru",
@@ -503,9 +503,9 @@
   "area": "Ooty",
   "at": 1797875941485,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "Pine Forest",
-  "note": "First stop of the bockaastays Pykara day. From Mettupalayam it needs about 2 hours each way, so it only works if you add an Ooty night.",
+  "note": "A quick walk among tall pines on the road towards Pykara, on Sunday’s way home.",
   "order": 1797875941485,
   "status": "todo",
   "t": null,
@@ -513,7 +513,7 @@
    "scenic",
    "photo"
   ],
-  "time": null
+  "time": "09:30"
  },
  "spots/seed-pykara-falls": {
   "area": "Pykara, Ooty",
@@ -521,7 +521,7 @@
   "by": "owner",
   "day": null,
   "name": "Pykara Waterfalls",
-  "note": "Cascades over red rock with a fenced walkway (hennashanid reel). About 2–2.5 hours each way from Mettupalayam, so it needs an Ooty night. Verify entry fee and hours.",
+  "note": "Near Sunday’s road but needs extra time; only if you are well ahead.",
   "order": 1797875941487,
   "status": "todo",
   "t": null,
@@ -535,16 +535,16 @@
   "area": "Pykara, Ooty",
   "at": 1797875941488,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "Pykara Lake and Boat House",
-  "note": "Misty lake with boats in the roamxindia reel and a boat house stop in bockaastays. Confirm boating times and ticket prices. Needs an Ooty night.",
+  "note": "Misty lake with a boat house on Sunday’s road. Skip boating if there is a queue, and leave by 11:15.",
   "order": 1797875941488,
   "status": "todo",
   "t": null,
   "tags": [
    "scenic"
   ],
-  "time": null
+  "time": "10:30"
  },
  "spots/seed-rose-garden": {
   "area": "Ooty",
@@ -610,12 +610,12 @@
   "time": "19:00"
  },
  "spots/seed-sun-breakfast": {
-  "area": "Mettupalayam",
+  "area": "Coonoor",
   "at": 1797875941505,
   "by": "owner",
   "day": 2,
-  "name": "Slow breakfast",
-  "note": "At the stay or nearby, before checkout at 10:30.",
+  "name": "Breakfast in Coonoor",
+  "note": "On the climb after a 06:00 start. No place chosen; pick one that is open early.",
   "order": 1797875941505,
   "status": "todo",
   "t": null,
@@ -629,64 +629,64 @@
   "area": "Salem area",
   "at": 1797875941506,
   "by": "owner",
-  "day": 2,
+  "day": null,
   "name": "Lunch on the highway near Salem",
   "note": "No place chosen. Pick a busy highway restaurant with parking; Coimbatore to Salem is about two hours of driving.",
   "order": 1797875941506,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "food"
   ],
-  "time": "14:00"
+  "time": null
  },
  "spots/seed-sun-tea": {
   "area": "Krishnagiri or Hosur",
   "at": 1797875941507,
   "by": "owner",
-  "day": 2,
+  "day": null,
   "name": "Tea break before the Bengaluru traffic",
   "note": "A last stretch and swap of drivers before the Hosur and Bengaluru approach, which is usually slow on Sunday evening.",
   "order": 1797875941507,
-  "status": "todo",
+  "status": "skip",
   "t": null,
   "tags": [
    "tea",
    "quick"
   ],
-  "time": "17:30"
+  "time": null
  },
  "spots/seed-theppakadu": {
   "area": "Mudumalai",
   "at": 1797875941473,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "Elephant camp at Theppakadu (verify)",
   "note": "The aanu_gram reel shows elephants being bathed and fed; it looks like this camp but I could not confirm. Check visiting hours and rules first, and skip it if you are behind.",
   "order": 1797875941473,
-  "status": "skip",
+  "status": "todo",
   "t": null,
   "tags": [
    "wild",
    "quick"
   ],
-  "time": null
+  "time": "13:30"
  },
  "spots/seed-wild-road": {
   "area": "Bandipur to Mudumalai",
   "at": 1797875941472,
   "by": "owner",
-  "day": null,
+  "day": 2,
   "name": "Bandipur–Mudumalai forest road",
-  "note": "Elephants and spotted deer seen from the road in the aanu_gram reel. Go only after the road opens at 06:00, stay in the car, never stop for or feed wildlife, and keep to the speed limit.",
+  "note": "Elephants and spotted deer seen from the road in the aanu_gram reel. Stay in the car, never stop for or feed wildlife, keep to the speed limit and be through well before dark.",
   "order": 1797875941472,
-  "status": "skip",
+  "status": "todo",
   "t": null,
   "tags": [
    "wild",
    "scenic"
   ],
-  "time": null
+  "time": "14:15"
  },
  "spots/sims": {
   "area": "Coonoor",
@@ -1099,14 +1099,15 @@
   "at": 1798096682723
  },
  "spots/seed-y-krishnagiri": {
-  "name": "Breakfast near Krishnagiri",
+  "name": "Tea break near Krishnagiri",
   "area": "Krishnagiri highway",
-  "note": "No place chosen. Pick a busy highway restaurant with parking.",
+  "note": "First stop after a 3 a.m. start. Stretch and swap drivers.",
   "tags": [
-   "food"
+   "tea",
+   "quick"
   ],
   "day": 0,
-  "time": "07:30",
+  "time": "05:00",
   "order": 1798097910231,
   "status": "todo",
   "by": "owner",
@@ -1114,15 +1115,14 @@
   "at": 1798097910231
  },
  "spots/seed-y-salem": {
-  "name": "Tea break near Salem",
+  "name": "Breakfast near Salem",
   "area": "Salem bypass",
-  "note": "Stretch and swap drivers.",
+  "note": "No place chosen. Pick a busy highway restaurant with parking.",
   "tags": [
-   "tea",
-   "quick"
+   "food"
   ],
   "day": 0,
-  "time": "09:45",
+  "time": "07:00",
   "order": 1798097910232,
   "status": "todo",
   "by": "owner",
@@ -1130,9 +1130,9 @@
   "at": 1798097910232
  },
  "spots/seed-y-cbe-lunch": {
-  "name": "Lunch near Coimbatore",
-  "area": "Coimbatore",
-  "note": "No place chosen. Christmas Day lunch can mean a wait.",
+  "name": "Lunch in Mettupalayam",
+  "area": "Mettupalayam",
+  "note": "No place chosen. Ask the stay; Christmas Day lunch can mean a wait.",
   "tags": [
    "food"
   ],
@@ -1147,18 +1147,34 @@
  "spots/seed-y-adiyogi": {
   "name": "Adiyogi statue, Isha Yoga Center",
   "area": "Velliangiri foothills, Coimbatore",
-  "note": "Outside the Nilgiris, so no e-pass. Expect Christmas crowds; check closing time and footwear rules on the day.",
+  "note": "Optional: about 62 km, over an hour each way from the stay. No e-pass needed. Expect Christmas crowds, check closing time and footwear rules, and rest first if the driver is tired.",
   "tags": [
    "must",
    "scenic",
    "photo"
   ],
   "day": 0,
-  "time": "14:00",
+  "time": "14:30",
   "order": 1798097910234,
   "status": "todo",
   "by": "owner",
   "t": null,
   "at": 1798097910234
+ },
+ "spots/seed-z-mysuru-tea": {
+  "name": "Short break at Mysuru",
+  "area": "Mysuru",
+  "note": "Stretch and swap drivers before the busy Bengaluru road.",
+  "tags": [
+   "tea",
+   "quick"
+  ],
+  "day": 2,
+  "time": "17:00",
+  "order": 1798118838480,
+  "status": "todo",
+  "by": "owner",
+  "t": null,
+  "at": 1798118838480
  }
 }

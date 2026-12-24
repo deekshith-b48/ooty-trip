@@ -48,7 +48,7 @@ function drive(seed){const r=rnd(seed),W=240,H=58,G=44,TAU=Math.PI*2,twice=P=>[.
 const money=v=>Ledger.fmt(v),spots=()=>Spots.all(),planned=()=>spots().filter(s=>Number.isInteger(s.day)&&s.plan!=='B'&&!Spots.isFood(s));
 const totals=()=>{try{return ExpenseCore.totals(Ledger.db)}catch{return null}};
 const SCREENS={
-home:{seed:7,obj:'car',eyebrow:'December 25–27 · dates confirmed',title:'Three days in<br>the blue hills',meta:'Peenya → Salem → Ooty → Coonoor → home',stats:()=>{const p=Packing.progress();return [['Travellers','5'],['Packed',p.done+'/'+p.total]]}},
+home:{seed:7,obj:'car',eyebrow:'December 25–27 · dates confirmed',title:'Three days in<br>the blue hills',meta:'Peenya → Salem → Ooty → Bandipur → home',stats:()=>{const p=Packing.progress();return [['Travellers','5'],['Packed',p.done+'/'+p.total]]}},
 plan:{photo:'tea',seed:11,obj:'car',eyebrow:'The route',title:'One road,<br>three chapters',meta:'Fri 25 · Sat 26 · Sun 27',stats:()=>[['Total drive','~'+(state.km||940)+' km'],['Stops planned',planned().length]]},
 places:{photo:'lake',seed:23,obj:'pin',eyebrow:'Places',title:'Where we<br>will stop',meta:'Vote, tag and drop into a day',stats:()=>[['Our spots',spots().length],['Must go',spots().filter(s=>(s.tags||[]).includes('must')).length]]},
 crew:{photo:'charing',seed:31,obj:'tent',eyebrow:'The crew',title:'Five on<br>the road',meta:'Packing, drivers and moments',stats:()=>{const p=Packing.progress();return [['Packed',p.done+'/'+p.total],['Moments',Board.count()]]}},
