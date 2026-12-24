@@ -1,36 +1,29 @@
-/* What a friend may see. Every field is copied by name, so anything new in storage stays private until it is added here.
-   Never sent: WhatsApp numbers, budget and estimates, history, notes and moments. */
-const fs=require('fs'),path=require('path'),C=require('../dist/expense-core.js');
+/* What a friend's copy of the app is given. Every field is copied by name, so anything new in storage stays private
+   until it is added here. Never sent: WhatsApp numbers, budget and estimates, history, notes and moments. */
+const C=require('../dist/expense-core.js');
+const PHOTO=/^data:image\/jpeg;base64,[A-Za-z0-9+\/]+=*$/;
+const KEEP={claims:'t name emoji role note at',spots:'name area note tags day time order status plan fromB lat lon by t at',packing:'text group done assignee at',votes:'v'};
+const pick=(o,keys)=>Object.fromEntries(keys.split(' ').filter(k=>o&&o[k]!==undefined).map(k=>[k,o[k]]));
+const rows=(docs,p)=>Object.entries(docs).filter(([k])=>k.startsWith(p+'/'));
 
-// The day headlines live in the app's source; read them from there so there is one copy.
-const DAYS=new Function('return '+/const days=(\[[\s\S]*?\]\]);/.exec(fs.readFileSync(path.join(__dirname,'..','dist','app.js'),'utf8'))[1])()
-  .map(([label,route,distance,text])=>({label,route,distance,text}));
-const PHOTO=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/]+=*$/;
-const str=(v,n=500)=>typeof v==='string'?v.slice(0,n):'';
-
-function view(docs,seat,stay){
-  const rows=p=>Object.entries(docs).filter(([k])=>k.startsWith(p+'/')).map(([,v])=>v);
-  // Same seat naming as the app: the newest card for a seat wins over the typed traveller name.
-  const given=docs['meta/names']?.names,names=[0,1,2,3,4].map(i=>str(given?.[i],60)||'Traveller '+(i+1)),crew=[];
-  for(const c of rows('claims').sort((a,b)=>(b.at||0)-(a.at||0))){
-    if(!Number.isInteger(c.t)||c.t<0||c.t>4||!str(c.name).trim()||crew[c.t])continue;
-    names[c.t]=str(c.name,60).trim();
-    crew[c.t]={name:names[c.t],photo:PHOTO.test(c.photo)?c.photo:''};
-  }
-  const stops=rows('spots').filter(s=>s.status!=='skip'&&str(s.name))
-    .map(s=>({day:[0,1,2].includes(s.day)?s.day:null,backup:s.plan==='B',time:str(s.time,5),name:str(s.name,80),area:str(s.area,80),note:str(s.note),done:s.status==='done',order:+s.order||0}))
-    .sort((a,b)=>(a.time||'99').localeCompare(b.time||'99')||a.order-b.order);
-  const packing=rows('packing').filter(p=>str(p.text)).map(p=>({text:str(p.text,120),group:str(p.group,40)||'General',done:!!p.done}));
-  return {seat,names,crew:[0,1,2,3,4].map(i=>crew[i]||null),days:DAYS.map(d=>({...d,text:d.text.replaceAll('{{STAY}}',stay)})),stops,packing,money:money(rows('entries'),names,seat),stay};
+function shared(docs,friend){
+  const out={};
+  for(const [c,keys] of Object.entries(KEEP))for(const [k,v] of rows(docs,c))out[k]=pick(v,keys);
+  for(const [k,v] of rows(docs,'claims'))if(PHOTO.test(v.photo))out[k].photo=v.photo;
+  for(const [k,v] of rows(docs,'requests'))if(v.by===friend)out[k]=pick(v,'name by at');
+  if(docs['meta/names'])out['meta/names']=pick(docs['meta/names'],'names');
+  out['meta/planner']={uid:'owner'};
+  out['meta/plan']={fields:pick(docs['meta/plan']?.fields,'drv0 drv1 drv2 placeSaved')};
+  return out;
 }
 
-// null means the ledger could not be added up; the page says so instead of showing a wrong figure.
-function money(records,names,seat){
+// Only this seat's figures, the expenses it shares and who repays whom. null: the ledger cannot be added up.
+function money(docs,seat){
   try{
-    const entries=records.filter(r=>!r.deleted&&r.e).map(r=>r.e),t=C.totals({version:1,names,entries});
+    const entries=rows(docs,'entries').map(([,v])=>v).filter(v=>!v.deleted&&v.e).map(v=>v.e),t=C.totals({version:1,names:['1','2','3','4','5'],entries});
     const lines=entries.filter(e=>(e.kind==='expense'||e.kind==='refund')&&e.shares[seat]!==undefined).sort((a,b)=>a.date.localeCompare(b.date))
-      .map(e=>{const sign=e.kind==='refund'?-1:1;return {date:e.date,what:str(e.description),by:names[e.payer],total:sign*e.amount,part:sign*e.shares[seat]}});
-    return {spent:t.spent,paid:t.paid[seat],share:t.shares[seat],balance:t.balance[seat],settle:t.suggestions.map(s=>({from:s.from,to:s.to,amount:s.amount})),lines};
+      .map(e=>{const sign=e.kind==='refund'?-1:1;return {date:e.date,what:String(e.description||'').slice(0,200),by:e.payer,total:sign*e.amount,part:sign*e.shares[seat]}});
+    return {paid:t.paid[seat],share:t.shares[seat],balance:t.balance[seat],settle:t.suggestions.map(s=>({from:s.from,to:s.to,amount:s.amount})),lines};
   }catch{return null}
 }
-module.exports=view;
+module.exports={shared,money};

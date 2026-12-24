@@ -60,7 +60,7 @@ async function flushPlan(){
   catch{pend={...batch,...pend}}finally{flushing=false;notify()}
   if(Object.keys(pend).length&&online&&!failed)timer=setTimeout(flushPlan,700)
 }
-const COLLS=['claims','votes','packing','board','spots'],colls=Object.fromEntries(COLLS.map(c=>[c,new Map()]));
+const COLLS=['claims','votes','packing','board','spots','requests'],colls=Object.fromEntries(COLLS.map(c=>[c,new Map()]));
 const need=()=>{if(!db)throw Error('Not connected.')};
 const put=(c,id,data)=>{need();return track(async()=>{await db.collection(c).doc(id).set(data);colls[c].set(id,data);changed(c)})};
 const merge=(c,id,data)=>{need();return track(async()=>{const r=db.collection(c).doc(id);if((await r.get()).exists)await r.update(data);else await r.set(data);emit(c)})};

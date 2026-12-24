@@ -18,8 +18,17 @@ function authed(headers,env){const m=/(?:^|;\s*)__Host-s=(\d+)\.([\w-]+)/.exec(h
 const signFriend=(exp,id,env)=>crypto.createHmac('sha256',env.SESSION_SECRET).update('friend|'+exp+'|'+id+'|'+env.JOIN_TOKEN).digest('base64url');
 function friendId(headers,env){const m=/(?:^|;\s*)__Host-f=(\d+)\.([\w-]+)\.([\w-]+)/.exec(headers.cookie||'');return m&&+m[1]>Date.now()&&eq(m[3],signFriend(m[1],m[2],env))?m[2]:null}
 const stayOf=env=>String(env.STAY_ADDRESS||'Livora, Mettupalayam').replace(/[^\w ,.\-\/]/g,'').trim();
-// The friend page reuses the app's forecast code; "module" makes that file stop after its pure functions.
-function tripPage(){const dist=f=>fs.readFileSync(path.join(__dirname,'..','dist',f),'utf8');return page('trip.html').replace('/*WEATHER*/',()=>'const module={};\n'+dist('weather-data.js')+'\n'+dist('weather.js'))}
+function appPage(env,cfg){
+  appHtml=appHtml||assemble({web:true});
+  const tag='<script>window.WEB='+JSON.stringify(cfg).replace(/</g,'\\u003c')+'</script>';
+  return appHtml.replaceAll('{{STAY}}',()=>stayOf(env)).replace('<!--WEB-->',()=>tag);
+}
+// Who may open the friends' copy: a friend whose card still exists, or the planner previewing it.
+async function viewer(headers,env,store){
+  const owner=authed(headers,env),id=owner?'owner':friendId(headers,env);if(!id)return null;
+  const {docs}=(await trip(store,env)).obj,card=docs['claims/'+id];
+  return owner||card?{id,seat:owner?0:card.t,docs}:null;
+}
 
 async function update(store,env,name,init,fn){
   const key=Buffer.from(env.DATA_KEY,'base64');
@@ -33,7 +42,7 @@ async function update(store,env,name,init,fn){
 const fresh=()=>({docs:JSON.parse(fs.readFileSync(path.join(__dirname,'..','seeds','web-start.json'),'utf8'))});
 const trip=(store,env,fn=()=>false)=>update(store,env,'trip.enc',fresh,fn);
 
-const PATH=/^(entries|history|board|packing|spots|votes|claims|meta)\/[\w-]{1,80}$/,BAD=['__proto__','constructor','prototype'];
+const PATH=/^(entries|history|board|packing|spots|votes|claims|meta|requests)\/[\w-]{1,80}$/,BAD=['__proto__','constructor','prototype'];
 const plain=v=>v&&typeof v==='object'&&!Array.isArray(v);
 const merge=(a,b)=>{for(const k of Object.keys(b))if(!BAD.includes(k))a[k]=plain(b[k])?merge(plain(a[k])?a[k]:{},b[k]):b[k];return a};
 function apply(db,op){
@@ -64,6 +73,18 @@ function friend(db,body){
   return {id:key.slice('claims/'.length)};
 }
 
+// The only thing a friend can write: a request for a place. It becomes a stop when the planner adds it.
+function suggest(db,id,body){
+  const card=db.docs['claims/'+id];if(!card)return 'signed_out';
+  const text=(v,n)=>String(v||'').trim().slice(0,n),name=text(body.name,80);
+  const asked=Object.entries(db.docs).filter(([k])=>k.startsWith('requests/')).map(([,r])=>r);
+  if(!name)return 'Name the place.';
+  if(asked.some(r=>String(r.name).toLowerCase()===name.toLowerCase()))return 'That place has already been asked for.';
+  if(asked.filter(r=>r.by===id).length>=5)return 'You have five places waiting. Let the planner answer those first.';
+  db.docs['requests/'+crypto.randomBytes(6).toString('hex')]={name,area:text(body.area,80),note:text(body.note,300),day:[0,1,2].includes(body.day)?body.day:null,by:id,t:card.t,at:Date.now()};
+  return null;
+}
+
 const CSP="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob:; connect-src 'self' https://api.open-meteo.com; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
 const reply=(status,body,extra={})=>({status,body,headers:{'content-type':typeof body==='string'&&body.startsWith('<')?'text/html; charset=utf-8':'application/json; charset=utf-8','cache-control':'no-store','content-security-policy':CSP,'x-content-type-options':'nosniff','referrer-policy':'no-referrer','x-robots-tag':'noindex, nofollow',...extra}});
 const json=(status,obj,extra)=>reply(status,JSON.stringify(obj),extra);
@@ -72,21 +93,13 @@ async function handle({method,path:p,headers,body},env,store){
   if(!env.DATA_KEY||!env.SESSION_SECRET||!env.PASS_HASH||!env.JOIN_TOKEN)return reply(503,'<!doctype html><meta charset="utf-8"><title>Setup needed</title><p>This planner is not set up yet. Run <code>node tools/setup.cjs</code>.</p>');
   if(method==='GET'){
     if(p==='/join')return reply(200,page('join.html'));
-    // The page holds no trip data; everything comes from /api/trip after the session check.
-    if(p==='/trip')return reply(200,tripPage());
-    if(p==='/api/trip'){
-      const owner=authed(headers,env),id=owner?null:friendId(headers,env);
-      if(!owner&&!id)return json(401,{error:'signed_out'});
-      const {docs}=(await trip(store,env)).obj,card=owner?null:docs['claims/'+id];
-      if(!owner&&!card)return json(401,{error:'signed_out'});
-      return json(200,view(docs,owner?0:card.t,stayOf(env)));
-    }
+    // The friends' copy is the same app. It holds no trip data until /api/shared accepts their session.
+    if(p==='/trip'){const who=await viewer(headers,env,store);return reply(200,who?appPage(env,{friend:who.id}):page('trip.html'))}
+    if(p==='/api/shared'){const who=await viewer(headers,env,store);return who?json(200,{docs:view.shared(who.docs,who.id),money:view.money(who.docs,who.seat)}):json(401,{error:'signed_out'})}
     if(p==='/api/db'){if(!authed(headers,env))return json(401,{error:'signed_out'});return json(200,{docs:(await trip(store,env)).obj.docs})}
     if(p!=='/')return json(404,{error:'not_found'});
     if(!authed(headers,env))return reply(200,page('login.html'));
-    appHtml=appHtml||assemble({web:true});
-    const cfg='<script>window.WEB='+JSON.stringify({join:env.JOIN_TOKEN}).replace(/</g,'\\u003c')+'</script>';
-    return reply(200,appHtml.replaceAll('{{STAY}}',()=>stayOf(env)).replace('<!--WEB-->',()=>cfg));
+    return reply(200,appPage(env,{join:env.JOIN_TOKEN}));
   }
   if(method!=='POST')return json(405,{error:'method'});
   // Same-origin JSON only: a form on another site cannot send this.
@@ -112,6 +125,11 @@ async function handle({method,path:p,headers,body},env,store){
     if(typeof result==='string')return json(400,{error:result});
     const exp=String(Date.now()+FRIEND_DAYS*864e5);
     return json(200,{ok:true},{'set-cookie':`__Host-f=${exp}.${result.id}.${signFriend(exp,result.id,env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${FRIEND_DAYS*86400}`});
+  }
+  if(p==='/api/suggest'){
+    const id=friendId(headers,env);if(!id)return json(401,{error:'signed_out'});
+    let error=null;await trip(store,env,db=>{error=suggest(db,id,b);return !error});
+    return error?json(error==='signed_out'?401:400,{error}):json(200,{ok:true});
   }
   if(p==='/api/db'){
     if(!authed(headers,env))return json(401,{error:'signed_out'});

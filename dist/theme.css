@@ -447,3 +447,9 @@ body.mapbig .fab{display:none}
 .wxsrc{font-size:12px;overflow-wrap:anywhere}
 #wx-note:empty{display:none}
 @media(max-width:699px){.herobar{padding:12px 16px 0}.wxpill{width:100%}.wxdays span{font-size:11px}}
+
+/* Friends' copy: nothing to edit. The server refuses their writes either way. */
+body[data-friend] :is([data-view=money],[data-view=more],#sync-pill,.fab,#ready,.joinbar,#board-root,[data-spedit],[data-spdel],[data-spmove],[data-spplan],[data-spdone],[data-vote],#sp-add,[data-done],[data-madd],[data-pack],#pack-form,[data-idea],#me-edit,.spent,label:has(#placeNote),.card:has(#notes),#home-root .quick){display:none!important}
+body[data-friend] :is(label:has([data-spday]),label:has([data-spstatus])){display:none}
+body[data-friend] .dock{grid-template-columns:repeat(5,1fr)}
+#ask-form label{display:grid;gap:4px}#ask-form :is(input,select){width:100%}

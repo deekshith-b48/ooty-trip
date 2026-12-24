@@ -4,7 +4,7 @@ A private trip planner for five friends: Peenya → Mysuru → Ooty → Coonoor 
 
 **Live:** https://ooty-trip-delta.vercel.app (sign-in required; friends use the invite link the planner sends them)
 
-One person (the planner) signs in and sees everything. The other four get one invite link where they add their first name, photo and WhatsApp number, and then see a view-only trip page at `/trip`. They cannot open or change the planner.
+One person (the planner) signs in and sees everything. The other four get one invite link where they add their first name, photo and WhatsApp number, and then get a read-only copy of the app at `/trip` (Home, Plan, Map, Places, Crew and Info, plus their own money on Home). They cannot open or change the planner; they can only ask you to add a place, and you add or dismiss it under **Places**.
 
 <img src="docs/home.jpg" alt="Home page on a phone" width="300"> <img src="docs/join.jpg" alt="Friend invite form on a phone" width="300">
 
@@ -76,7 +76,7 @@ Travel videos to preview the hill towns.
 - **Sign-in:** one passphrase, checked on the server. Only a salted scrypt hash is stored. Wrong guesses are slowed down.
 - **Session:** signed, HTTP-only, secure cookie for 14 days. Changing the passphrase signs every device out.
 - **Encryption:** all saved data, including friends' photos and numbers, is encrypted with AES-256-GCM before it is written to a private Vercel Blob store. Connections use HTTPS. This is encryption at rest, not end-to-end: the server holds the key.
-- **Friends:** the invite link adds a card and keeps that phone signed in to the view-only page for 30 days. They see the day plan, places, weather, packing, crew names and photos, the stay address, their own share and who pays whom. They do not get WhatsApp numbers, budget, history, notes or any editing. Four seats at most. Anyone who has the link can take a free seat, or update a card if they also know its number, so send it only to your friends. Freeing a seat ends that phone's access.
+- **Friends:** the invite link adds a card and keeps that phone signed in to the read-only copy for 30 days. They see the day plan, places, weather, packing, crew names and photos, the stay address, their own share and who pays whom. They do not get WhatsApp numbers, budget, history, notes or any editing. The one thing they can send is a request for a place (five waiting per friend). Four seats at most. Anyone who has the link can take a free seat, or update a card if they also know its number, so send it only to your friends. Freeing a seat ends that phone's access.
 - **This repository is public.** It holds no friend data, no secrets and no street address. It does show the trip dates and start time.
 
 ## Put it online (Vercel)

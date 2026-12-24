@@ -9,8 +9,8 @@ const BASE=[['coin','Add an expense','money',()=>jump('money','#qx-amount')],['p
 ['star','Change theme','light dark',()=>$$('#theme-btn').click()],['sos','Call 112 emergency','police help',()=>location.href='tel:112'],['sos','Call 108 ambulance','medical help',()=>location.href='tel:108']];
 document.getElementById('appwrap').insertAdjacentHTML('beforeend','<dialog id="cmd" aria-label="Search and commands"><div class="cmdline"><span aria-hidden="true">&gt;</span><input id="cmd-q" type="search" autocomplete="off" aria-label="Search or type a command" placeholder="add expense, Ooty, packing…"></div><div id="cmd-list"></div><p class="note">↑ ↓ to move · Enter to open · Esc to close</p></dialog>');
 const dlg=$$('#cmd'),q=$$('#cmd-q'),list=$$('#cmd-list');let shown=[];
-function found(){const t=q.value.trim().toLowerCase(),hit=(...s)=>s.join(' ').toLowerCase().includes(t);if(!t)return BASE.slice(0,9);
-  return [...BASE.filter(c=>hit(c[1],c[2])),
+function found(){const t=q.value.trim().toLowerCase(),hit=(...s)=>s.join(' ').toLowerCase().includes(t);const B=window.WEB?.friend?BASE.filter(c=>!/^(Add|Post)|Money|Settings/.test(c[1])):BASE;if(!t)return B.slice(0,9);
+  return [...B.filter(c=>hit(c[1],c[2])),
     ...Spots.all().filter(s=>hit(s.name,s.area||'')).map(s=>['pin',s.name,s.area||'spot',()=>{jump('places','#spots-root');const i=$$('#sp-fq');i.value=s.name;i.dispatchEvent(new Event('input',{bubbles:true}))}]),
     ...Ledger.db.entries.filter(e=>e.description&&hit(e.description)).map(e=>['coin',e.description,Ledger.fmt(e.amount)+' · '+e.date,()=>jump('money','#money-expenses')])].slice(0,12)}
 function draw(){shown=found();list.innerHTML=shown.map((c,i)=>`<button type="button" data-i="${i}">${Dots.icon(c[0])}<span>${esc2(c[1])}</span><small>${esc2(c[2])}</small></button>`).join('')||'<p class="muted">Nothing matches.</p>'}
